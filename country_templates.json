@@ -751,7 +751,7 @@
             {
                 "name": "Biotin",
                 "form": "Tab.",
-                "strength": "5000 mg",
+                "strength": "5000 mcg",
                 "morning": "",
                 "afternoon": "1",
                 "night": "",
@@ -770,7 +770,7 @@
                 "bedtime": ""
             },
             {
-                "name": "Centrum Men",
+                "name": "Multivitamin & Multimineral",
                 "form": "Tab.",
                 "strength": "",
                 "morning": "",
@@ -791,13 +791,13 @@
                 "bedtime": ""
             },
             {
-                "name": "Scalo Lot. Minoxil 5%",
+                "name": "Minoxidil 5% Topical Solution",
                 "form": "",
                 "strength": "",
                 "morning": "",
                 "afternoon": "",
                 "night": "",
-                "customDose": "Spray twice daily onto the scalp",
+                "customDose": "Apply 1 mL to the affected areas of the dry scalp twice daily",
                 "meal": "",
                 "duration": "3",
                 "unit": "Months",
@@ -807,7 +807,7 @@
                 "eligibility": "",
                 "optionGroup": "",
                 "weightBased": false,
-                "ingredient": "Minoxidil 5% Topical Solution",
+                "ingredient": "",
                 "country": "SA",
                 "bedtime": ""
             }
