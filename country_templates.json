@@ -677,5 +677,56 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-516d0057-544f-4a3a-acf1-97398e7edd58",
+        "country": "BD",
+        "name": "Low milk flow",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Don A",
+                "form": "Tab.",
+                "strength": "10 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+1+1---খাবার আগে ১৫ দিন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Lacto Plus",
+                "form": "Cap.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+0+1---খাবার পর ১ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
