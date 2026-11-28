@@ -274,7 +274,7 @@
         "keywords": "",
         "medicines": [
             {
-                "name": "Anfrer",
+                "name": "Anfree",
                 "form": "Tab.",
                 "strength": "10",
                 "morning": "",
@@ -632,6 +632,36 @@
                 "afternoon": "",
                 "night": "",
                 "customDose": "মাথা ও শরীরে মেখে ৫ মিনিট রেখে ঘষে ঘষে  পরিষ্কার করবেন সপ্তাহে অন্তত ৪ দিন, চলবে।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-a5da0f21-fcfc-49ef-aadc-48cae194c005",
+        "country": "BD",
+        "name": "Itching valvae",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Vaginal Cap. V-Cap",
+                "form": "",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "মাসিকের রাস্তায় ১টি ক্যাপসুল দিয়ে রাতে ঘুমাবেন, ১২ রাত।",
                 "meal": "",
                 "duration": "",
                 "unit": "",
