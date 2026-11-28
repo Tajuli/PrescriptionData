@@ -728,7 +728,7 @@
         "keywords": "",
         "medicines": [
             {
-                "name": "Finasteride",
+                "name": "Propecia",
                 "form": "Tab.",
                 "strength": "1 mg",
                 "morning": "1",
@@ -744,14 +744,14 @@
                 "eligibility": "",
                 "optionGroup": "",
                 "weightBased": false,
-                "ingredient": "",
+                "ingredient": "Finasteride 1 mg",
                 "country": "SA",
                 "bedtime": ""
             },
             {
                 "name": "Biotin",
                 "form": "Tab.",
-                "strength": "5000 mcg",
+                "strength": "1000 mcg",
                 "morning": "",
                 "afternoon": "1",
                 "night": "",
@@ -808,6 +808,27 @@
                 "optionGroup": "",
                 "weightBased": false,
                 "ingredient": "",
+                "country": "SA",
+                "bedtime": ""
+            },
+            {
+                "name": "HealthAid B-Vital",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "Vitamin B Complex + Zinc 10 mg Effervescent Tablet",
                 "country": "SA",
                 "bedtime": ""
             }
