@@ -728,7 +728,7 @@
         "keywords": "",
         "medicines": [
             {
-                "name": "Propecia",
+                "name": "Finasteride",
                 "form": "Tab.",
                 "strength": "1 mg",
                 "morning": "1",
@@ -744,7 +744,7 @@
                 "eligibility": "",
                 "optionGroup": "",
                 "weightBased": false,
-                "ingredient": "Finasteride 1 mg",
+                "ingredient": "",
                 "country": "SA",
                 "bedtime": ""
             },
@@ -786,7 +786,7 @@
                 "eligibility": "",
                 "optionGroup": "",
                 "weightBased": false,
-                "ingredient": "Multivitamin & Multimineral Tablet (Men's Formula)",
+                "ingredient": "Multivitamin & Multimineral",
                 "country": "SA",
                 "bedtime": ""
             },
