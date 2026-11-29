@@ -906,5 +906,77 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-sa-6de59773-c9c3-4ad8-ad5c-de54914efc89",
+        "country": "AF",
+        "name": "Hair Loss",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Finasteride",
+                "form": "Tab.",
+                "strength": "1 mg",
+                "morning": "1",
+                "afternoon": "",
+                "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "",
+                "unit": "Continue",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "AF",
+                "bedtime": ""
+            },
+            {
+                "name": "Biotin",
+                "form": "Tab.",
+                "strength": "1000 mcg",
+                "morning": "",
+                "afternoon": "1",
+                "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "AF",
+                "bedtime": ""
+            },
+            {
+                "name": "Minoxidil 5% Topical Solution",
+                "form": "",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Apply 1 mL to the affected areas of the dry scalp twice daily. Review after 3 months.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "AF",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
