@@ -834,5 +834,77 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-sa-4d4de7ce-3b79-442c-a05e-12f22f34a1e1",
+        "country": "SA",
+        "name": "Scabies",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Permethrin 5%",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Apply 30 g of cream to the entire body from the neck down at night. Leave it on for 8–14 hours, then wash it off thoroughly the following morning. Repeat the same procedure using another 30 g of cream after 7 days.\nAll household members should be treated simultaneously. Wash clothes, towels, and bed linen used during the previous 3 days in hot water.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "SA",
+                "bedtime": ""
+            },
+            {
+                "name": "Ivermectin",
+                "form": "Tab.",
+                "strength": "3 mg",
+                "morning": "5",
+                "afternoon": "",
+                "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "",
+                "unit": "",
+                "frequency": "Repeat the same dose after 7 days.",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "SA",
+                "bedtime": ""
+            },
+            {
+                "name": "Levocetirizine",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "5",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "SA",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
