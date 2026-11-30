@@ -1071,5 +1071,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-4ff420cd-2685-4ef8-a19f-76ef878d1f84",
+        "country": "BD",
+        "name": "Anaemia",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Zif-CI",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+0---খাবার আগে ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
