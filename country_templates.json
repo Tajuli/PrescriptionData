@@ -1101,5 +1101,37 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-d680302c-2769-4730-8faa-c2079e4a61dc",
+        "country": "BD",
+        "name": "melasma",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Melano",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "২ মাস রাতে ঘুমানোর ত্রিশ মিনিট আগে আক্রান্ত স্থানে পাতলা করে মাখবেন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "রোদে যাওয়ার আগে অবশ্যই SPF 50 প্লাস সানস্ক্রিন ব্যবহার করবেন। প্রতি তিন থেকে চার ঘন্টা পর পর আবার ব্যবহার করবেন।"
+        ]
     }
 ]
