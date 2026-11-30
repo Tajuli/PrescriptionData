@@ -1136,5 +1136,35 @@
         "advicePoints": [
             "রোদে যাওয়ার আগে অবশ্যই SPF 50 প্লাস সানস্ক্রিন ব্যবহার করবেন। প্রতি তিন থেকে চার ঘন্টা পর পর আবার ব্যবহার করবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-3415683f-e351-4f62-899e-7245e7b1cd37",
+        "country": "BD",
+        "name": "Hyper Pigmentation",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Retin A 0.05%",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "পরিষ্কার ও শুকনো ত্বকে রাতে পাতলা করে দিয়ে ঘুমাবেন, ৬ মাস চলবে।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
