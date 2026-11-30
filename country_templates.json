@@ -1352,5 +1352,69 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-sa-8c48bb75-8cca-4440-8aca-ef9fc89c9c26",
+        "country": "SA",
+        "name": "Melasma",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Azelaic Acid 20%",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Apply a thin layer to the affected areas of the face once daily at night for the first week, then gradually increase to twice daily as tolerated. Continue for 3 months.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "SA",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "Use broad-spectrum SPF 50+ sunscreen during the daytime."
+        ]
+    },
+    {
+        "id": "bundled-sa-b4ebd2c4-d29d-4b4e-88ec-5e084bfc02e1",
+        "country": "IT",
+        "name": "Melasma",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Azelaic Acid 20%",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Apply a thin layer to the affected areas of the face once daily at night for the first week, then gradually increase to twice daily as tolerated. Continue for 3 months.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "IT",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "Use broad-spectrum SPF 50+ sunscreen during the daytime."
+        ]
     }
 ]
