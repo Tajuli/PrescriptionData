@@ -82,7 +82,7 @@
     {
         "id": "bundled-bd-4bb9fb4c-237a-4a03-aa07-1fd182bed122",
         "country": "BD",
-        "name": "Hair fall",
+        "name": "Hair Loss",
         "keywords": "",
         "medicines": [
             {
@@ -529,7 +529,7 @@
     {
         "id": "bundled-bd-8ee23b8c-db03-40c8-bc63-7404cdc9a7d4",
         "country": "BD",
-        "name": "Fungal infection (Tinea corporis)",
+        "name": "Tinea Corporis",
         "keywords": "",
         "medicines": [
             {
@@ -643,7 +643,7 @@
     {
         "id": "bundled-bd-a5da0f21-fcfc-49ef-aadc-48cae194c005",
         "country": "BD",
-        "name": "Itching valvae",
+        "name": "Itching Valvae",
         "keywords": "",
         "medicines": [
             {
@@ -673,7 +673,7 @@
     {
         "id": "bundled-bd-516d0057-544f-4a3a-acf1-97398e7edd58",
         "country": "BD",
-        "name": "Low milk flow",
+        "name": "Low Milk Flow",
         "keywords": "",
         "medicines": [
             {
@@ -1108,7 +1108,7 @@
     {
         "id": "bundled-bd-d680302c-2769-4730-8faa-c2079e4a61dc",
         "country": "BD",
-        "name": "melasma",
+        "name": "Melasma",
         "keywords": "",
         "medicines": [
             {
