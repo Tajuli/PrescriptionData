@@ -1685,5 +1685,77 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-cfbe311a-4ae5-48be-a22f-4e0e2e49fb14",
+        "country": "BD",
+        "name": "Head Lice",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Scabo",
+                "form": "Tab.",
+                "strength": "6 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "(ওজন: ২০-৩৫ কেজি)\n1+0+0---খাবার পর। প্রতি চার দিন পর পর ১টি করে ট্যাবলেট খেতে হবে। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Scabo",
+                "form": "Tab.",
+                "strength": "12 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "(ওজন: ৩৬-৭৫ কেজি)\n1+0+0---খাবার পর। প্রতি চার দিন পর পর ১টি করে ট্যাবলেট খেতে হবে। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "(গর্ভাবস্থায় খাওয়া যাবে না।)",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Scabo",
+                "form": "Tab.",
+                "strength": "6 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "(ওজন: ৭৫ কেজির বেশি)\n3+0+0---খাবার পর। প্রতি চার দিন পর পর ৩টি করে ট্যাবলেট খেতে হবে। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "(গর্ভাবস্থায় খাওয়া যাবে না।)",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
