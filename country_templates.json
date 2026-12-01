@@ -1926,5 +1926,56 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-4ccc240e-4c77-4fb5-9a53-b231ac9f181a",
+        "country": "BD",
+        "name": " Migraine ",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Anfree",
+                "form": "Tab.",
+                "strength": "10",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+1+0---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Tryptin",
+                "form": "Tab.",
+                "strength": "10 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+0+1---খাবার পর ৩মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "(ঘুমানোর ১ ঘন্টা আগে খাবেন।)",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
