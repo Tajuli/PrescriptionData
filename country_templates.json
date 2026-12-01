@@ -1754,6 +1754,27 @@
                 "ingredient": "",
                 "country": "BD",
                 "bedtime": ""
+            },
+            {
+                "name": "Licnil 1%",
+                "form": "",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "পরিষ্কার ও শুকনো মাথায় পর্যাপ্ত পরিমাণ  লোশন নিয়ে মাথার ত্বক ও চুলে ভালো করে মেখে ১০ থেকে ১৫ মিনিট রেখে ধুয়ে ফেলুন। প্রয়োজনে ৭ থেকে ১৪ দিন পর আরো একবার ব্যবহার করা যাবে। (ছয় মাসের চেয়ে কম বয়স্ক শিশুর ক্ষেত্রে ব্যবহার করা যাবে না) ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
             }
         ],
         "advicePoints": []
@@ -1875,5 +1896,35 @@
             "প্রতিদিন অন্ততপক্ষে সাড়ে তিন লিটার পানি পান করবেন।",
             "প্রতিদিন এর খাদ্য তালিকায় দেশীয় ফলমূল রাখুন। যেমন: আম, পেয়ারা, কলা, ইত্যাদি।"
         ]
+    },
+    {
+        "id": "bundled-bd-a759728c-fc1d-4db3-ad16-0265ef3f1748",
+        "country": "BD",
+        "name": "Grey Hair",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Solbion",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+0---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
