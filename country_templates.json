@@ -2181,5 +2181,79 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-d3253a8c-2365-4657-9c2a-6f9cd37a6a39",
+        "country": "BD",
+        "name": "UTI",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Nintoin SR",
+                "form": "Cap.",
+                "strength": "100 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার পর ৭ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Remmo ",
+                "form": "Tab.",
+                "strength": "20 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার আগে ৭ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Uroza ",
+                "form": "Tab.",
+                "strength": "200 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+1+1---খাবার পর ৩ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "প্রতিদিন মেপে অন্ততপক্ষে সাড়ে তিন লিটার পানি পান করবেন।"
+        ]
     }
 ]
