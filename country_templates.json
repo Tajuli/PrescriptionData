@@ -1979,8 +1979,8 @@
         "advicePoints": []
     },
     {
-        "id": "bundled-bd-657a01bf-9e58-4518-86ae-cd7c6a7e7c6a",
-        "country": "BD",
+        "id": "bundled-bd-fa64a609-83a5-40fd-8b79-bada9b7e5848",
+        "country": "INTL",
         "name": "Tinea cruris",
         "keywords": "",
         "medicines": [
@@ -2002,7 +2002,7 @@
                 "optionGroup": "",
                 "weightBased": false,
                 "ingredient": "",
-                "country": "BD",
+                "country": "INTL",
                 "bedtime": ""
             },
             {
@@ -2023,7 +2023,7 @@
                 "optionGroup": "",
                 "weightBased": false,
                 "ingredient": "",
-                "country": "BD",
+                "country": "INTL",
                 "bedtime": ""
             }
         ],
