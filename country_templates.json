@@ -2255,5 +2255,103 @@
         "advicePoints": [
             "প্রতিদিন মেপে অন্ততপক্ষে সাড়ে তিন লিটার পানি পান করবেন।"
         ]
+    },
+    {
+        "id": "bundled-intl-c899a20c-5afc-4897-a859-8b1410107892",
+        "country": "INTL",
+        "name": "Premature Ejaculation",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Paroxetine",
+                "form": "Tab.",
+                "strength": "10 mg",
+                "morning": "1",
+                "afternoon": "",
+                "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "30",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            },
+            {
+                "name": "Multivitamin + Multimineral",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "1",
+                "afternoon": "",
+                "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            },
+            {
+                "name": "Zinc (Elemental Zinc 10 mg)",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "1",
+                "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            },
+            {
+                "name": "Cholecalciferol (Vitamin D3) 1000 IU",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "Practise pelvic floor (Kegel) exercises regularly.",
+            "Practise the stop–start technique during intercourse.",
+            "Use a condom to reduce penile sensitivity.",
+            "Try the partner-on-top position if comfortable."
+        ]
     }
 ]
