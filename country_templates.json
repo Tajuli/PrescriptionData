@@ -2028,5 +2028,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-a9ec63da-65a5-4bcf-8f0a-be1fc39feea3",
+        "country": "BD",
+        "name": "Impetigo",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Trego 2%",
+                "form": "Ointment.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "আক্রান্ত স্থানে দিনে তিন থেকে চারবার ১৪দিন লাগাবেন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
