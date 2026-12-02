@@ -638,6 +638,27 @@
                 "bedtime": ""
             },
             {
+                "name": "Dermasol N ",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "আক্রান্ত স্থান ও এর চারপাশের কিছু জায়গা সহ দিনে দুইবার ব্যবহার করবেন, ১৫ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
                 "name": "Select Plus 2%",
                 "form": "Shampoo.",
                 "strength": "",
