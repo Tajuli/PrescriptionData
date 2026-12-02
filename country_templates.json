@@ -1977,5 +1977,56 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-657a01bf-9e58-4518-86ae-cd7c6a7e7c6a",
+        "country": "BD",
+        "name": "Tinea cruris",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Itraconazolo",
+                "form": "Cap.",
+                "strength": "100 mg",
+                "morning": "1",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "2",
+                "unit": "Weeks",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Clotrimazole 1%",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Apply a thin layer to the affected external skin twice daily for 2–4 weeks.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
