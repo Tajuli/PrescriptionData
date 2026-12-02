@@ -2130,5 +2130,56 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-305e789b-c871-4c6f-b9f4-2bde4656aa7c",
+        "country": "BD",
+        "name": "Secondary Amenorrhea",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Zif-CI",
+                "form": "Cap.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+0---খাবার আগে ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Mensil N",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+1+1---খাবার পর সাত দিন। \n(ঔষধ বন্ধ করার তিন থেকে সাত দিনের মধ্যে মাসিক হবে ইনশাআল্লাহ) ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
