@@ -636,6 +636,27 @@
                 "ingredient": "",
                 "country": "BD",
                 "bedtime": ""
+            },
+            {
+                "name": "Alcet",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "0",
+                "customDose": "0+0+1---খাবার পর ১মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
             }
         ],
         "advicePoints": []
