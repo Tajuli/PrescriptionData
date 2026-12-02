@@ -2100,5 +2100,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-5a1a25a3-7a37-42ec-8775-c2a0cbf370c3",
+        "country": "BD",
+        "name": "Reduction of unwanted hair",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Wonica",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "লোমশ স্থানে দিনে দুইবার ৬ মাস লাগাবেন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
