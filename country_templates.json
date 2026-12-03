@@ -2354,5 +2354,82 @@
             "Try the partner-on-top position if comfortable.",
             "Maintain a balanced diet and sleep for 7–8 hours daily."
         ]
+    },
+    {
+        "id": "bundled-bd-b512ec1e-f7bd-4f2c-8bc8-6f9c22abb086",
+        "country": "BD",
+        "name": "Premature Ejaculation",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Filwell Gold",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+1+0---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Xinc-B",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+1+0---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Oxat",
+                "form": "Tab.",
+                "strength": "10 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+0---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "নিজে নিজে হঠাৎ করে এই ঔষধ বন্ধ করবেন না। ",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "সহবাসের সময় স্ত্রী স্যাটিসফাইড না হওয়া পর্যন্ত উপরে থাকবে। স্ত্রী স্যাটিসফাইড হওয়ার পরে পুরুষ চাইলে উপরে উঠবে।",
+            "প্রতিদিন ১০ থেকে ১৫ মিনিট কেগেল এক্সারসাইজ করতে হবে।",
+            "সহবাসের সময় বাড়ানোর জন্য কনডম ব্যবহার করা যেতে পারে।",
+            "বীর্যপাত হয়ে যাওয়ার আগেই থেমে যেতে হবে এবং কিছুক্ষণ শ্বাস ব্যায়াম করতে হবে।"
+        ]
     }
 ]
