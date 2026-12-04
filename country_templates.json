@@ -2689,5 +2689,77 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-1d840985-f52b-4dae-a2f0-0f11943a4d8a",
+        "country": "BD",
+        "name": "Menorrhagia",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Mensil N",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+1+1....ব্লিডিং চলাকালীন খাবার পর তিন বেলা  খাবেন।(ব্লিডিং বন্ধ হলে শুধুমাত্র রাতে খাবেন টানা ২১ দিন) \n",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Medroxy",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "ব্লিডিং চলাকালীন খাবার পর তিন বেলা খাবেন এবং ব্লিডিং বন্ধ হলে শুধুমাত্র রাতে খাবেন টানা ২১ দিন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Traxyl",
+                "form": "Cap.",
+                "strength": "500 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "ব্লিডিং চলাকালীন খাবার পর তিনবেলা খাবেন ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
