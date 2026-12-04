@@ -2435,5 +2435,80 @@
             "সহবাসের স্থায়িত্ব বাড়াতে কনডম ব্যবহার করতে পারেন।",
             "বীর্যপাতের অনুভূতি আসার আগেই সহবাস সাময়িকভাবে বন্ধ করে গভীর শ্বাস-প্রশ্বাস নেবেন। উত্তেজনা কমে এলে পুনরায় সহবাস শুরু করবেন। এভাবে স্টপ-স্টার্ট পদ্ধতি অনুশীলন করবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-eaec38ba-08fc-4259-bac9-49ca399a4820",
+        "country": "BD",
+        "name": "Generalized Weakness",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "K2cal",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+0+1---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Filwell Gold",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+1+0---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Solbion",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+0---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "পর্যাপ্ত পরিমাণ স্বাস্থ্যকর খাবার খাবেন।",
+            "সাত থেকে আট ঘণ্টা নিরবিচ্ছিন্ন ঘুম নিশ্চিত করবেন।"
+        ]
     }
 ]
