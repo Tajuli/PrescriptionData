@@ -2761,5 +2761,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-cf92663e-5ba4-4ea9-a68e-c3bb0d05aee4",
+        "country": "BD",
+        "name": "Low back pain",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "K2cal",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+0+1---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
