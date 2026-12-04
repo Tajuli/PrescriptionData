@@ -2821,5 +2821,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-5920a641-3688-410d-828c-6db2a7f293be",
+        "country": "BD",
+        "name": "Scar",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Antiscar gel",
+                "form": "",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "আক্রান্ত স্থানের দিনে দুই থেকে তিনবার লাগাবেন... ৬ মাস",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
