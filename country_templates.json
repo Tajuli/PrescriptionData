@@ -2791,5 +2791,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-e5f343f4-8d67-4b5e-8d1a-9b832ebed14d",
+        "country": "BD",
+        "name": "Overactive bladder",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Mirader",
+                "form": "Tab.",
+                "strength": "25 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+0+1---খাবার পর খাবেন। চলবে। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
