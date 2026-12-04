@@ -2510,5 +2510,35 @@
             "পর্যাপ্ত পরিমাণ স্বাস্থ্যকর খাবার খাবেন।",
             "সাত থেকে আট ঘণ্টা নিরবিচ্ছিন্ন ঘুম নিশ্চিত করবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-2420f6dc-9d29-4632-8bcf-75aedce53b49",
+        "country": "BD",
+        "name": "Palpitation",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Indever",
+                "form": "Tab.",
+                "strength": "10 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
