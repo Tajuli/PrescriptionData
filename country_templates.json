@@ -2638,5 +2638,56 @@
             "হাত ভিজলে দ্রুত শুকিয়ে ফেলবেন।",
             "দিনে কমপক্ষে তিন থেকে চার বার পেট্রোলিয়াম জেলি দিয়ে আক্রান্ত স্থান কভার করে রাখবেন। ভেজার পর অবশ্যই পেট্রোলিয়াম জেলি ব্যবহার করবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-445f8904-6938-44b5-b0df-82086a362c04",
+        "country": "BD",
+        "name": "Skin Infection ",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Flucloxin",
+                "form": "Cap.",
+                "strength": "500 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+1+1+1---খাবার পর ৭ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Remmo ",
+                "form": "Tab.",
+                "strength": "20 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার আগে ৭ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
