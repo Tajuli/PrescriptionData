@@ -2974,5 +2974,39 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-263c1ae1-357f-48c9-bca6-9e26a7898d93",
+        "country": "BD",
+        "name": "Constipation",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Syp. Avolac",
+                "form": "",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "প্রতি রাতে ৩ চামচ খেয়ে ঘুমাবেন। (কষা থাকলে)",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "প্রতিদিন অন্ততপক্ষে সাড়ে তিন লিটার পানি পান করবেন।",
+            "খাদ্য তালিকায় প্রচুর পরিমাণে সবজি রাখবেন। বাটি ভরে ভরে সবজি খাবেন।",
+            "টয়লেটে বেশি সময় বসে থাকবেন না।"
+        ]
     }
 ]
