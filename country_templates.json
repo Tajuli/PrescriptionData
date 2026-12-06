@@ -3059,5 +3059,88 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-3c7a0f61-f6e4-4ea5-a69f-5511e641b895",
+        "country": "BD",
+        "name": "Hookworm Infection",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Alben DS",
+                "form": "Tab.",
+                "strength": "400 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "সকালে খাবার পর ১টি ট্যাবলেট  চুষে খাবেন। এবং সাতদিন পরে একই নিয়মে আরো একটি ট্যাবলেট সকালবেলা খাবার পর চুষে খাবেন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Syp. Solas",
+                "form": "",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "১ থেকে ৫ বছর বয়সী বাচ্চাদের ১ চামচ করে সকালে ও রাতে টানা তিন দিন খাবার আগে খাওয়াবেন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "বাড়ির সকলে একই সাথে চিকিৎসা নিতে হবে।"
+        ]
+    },
+    {
+        "id": "bundled-bd-9b78c6ac-917c-48d2-a7bb-a6d3a9e350f4",
+        "country": "BD",
+        "name": "Proctitis",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Anustat",
+                "form": "Ointment.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "প্রতিদিন সকালে ও রাতে এবং প্রতিবার মলত্যাগের পরে মলদ্বারে ৩ মাস লাগাবেন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
