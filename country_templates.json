@@ -3551,5 +3551,81 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-intl-ccb369dc-2f78-4d3b-a93e-ad46087db75d",
+        "country": "INTL",
+        "name": "Constipation",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Powder. Macrogol 4000 10 g",
+                "form": "",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Dissolve 1 sachet in a glass of water and take orally every morning for 14 days.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            },
+            {
+                "name": "Bisacodyl",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": "1"
+            },
+            {
+                "name": "Syp. Lactulose 3.35 g/5 mL",
+                "form": "",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Take 15 mL orally twice daily for 14 days. Adjust the dose according to stool consistency.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "Drink at least 3.5 litres of water daily.",
+            "Include plenty of vegetables in your daily diet. Eat generous portions of vegetables.",
+            "Avoid prolonged sitting on the toilet."
+        ]
     }
 ]
