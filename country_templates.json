@@ -3479,5 +3479,35 @@
             "চুলকানোর সময় ত্বকে আঁচড় দেওয়া থেকে বিরত থাকবেন।",
             "পরিবারের সকল সদস্য একই সময়ে চিকিৎসা গ্রহণ করবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-dfd11cd1-7983-4d3d-87ad-532b22901565",
+        "country": "BD",
+        "name": "Common Cold",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Inj. Influvax Tetra",
+                "form": "",
+                "strength": "0.5 mL",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "প্রতিবছর শীতের শুরুতে একটি ভ্যাকসিন দিয়ে নিবেন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
