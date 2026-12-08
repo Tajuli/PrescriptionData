@@ -3629,5 +3629,56 @@
             "Avoid excessive straining and prolonged sitting on the toilet.",
             "Do not suppress the urge to defecate."
         ]
+    },
+    {
+        "id": "bundled-bd-d6e311b2-1295-4dd0-b0fe-a8ad4627c046",
+        "country": "BD",
+        "name": "Dysmenorrhoea",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Dysmen",
+                "form": "Tab.",
+                "strength": "250 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+1+1---খাবার পর (মাসিকের সময় বেশি ব্যথা হলে খাবেন)। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Remmo ",
+                "form": "Tab.",
+                "strength": "20 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার আগে ৭ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
