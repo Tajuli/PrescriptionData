@@ -3075,7 +3075,7 @@
     {
         "id": "bundled-bd-e5731d72-0702-4d96-b060-3dc326442622",
         "country": "BD",
-        "name": "contraception ",
+        "name": "Contraception ",
         "keywords": "",
         "medicines": [
             {
@@ -3085,7 +3085,7 @@
                 "morning": "",
                 "afternoon": "",
                 "night": "",
-                "customDose": "0+0+1....মাসিকের প্রথম দিন থেকে শুরু করবেন প্রতি রাতে খাবার পর একটি করে। ",
+                "customDose": "0+0+1---খাবার পর। মাসিকের প্রথম দিন থেকে শুরু করবেন, চলবে।",
                 "meal": "",
                 "duration": "",
                 "unit": "",
