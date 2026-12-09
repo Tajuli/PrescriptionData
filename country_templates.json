@@ -3775,5 +3775,35 @@
         "advicePoints": [
             "সঠিক মাপের ব্রা ব্যবহার করবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-3bbc4e6b-e1f2-4175-8ece-9380bf9a6bcb",
+        "country": "BD",
+        "name": "PCOS",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Delcyst",
+                "form": "Cap.",
+                "strength": "500 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+0---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
