@@ -3802,6 +3802,27 @@
                 "ingredient": "",
                 "country": "BD",
                 "bedtime": ""
+            },
+            {
+                "name": "Informet XR",
+                "form": "Tab.",
+                "strength": "500 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+0+1---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
             }
         ],
         "advicePoints": []
