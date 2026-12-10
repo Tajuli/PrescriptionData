@@ -3954,5 +3954,81 @@
             "একবার ভুল করে সিগারেট খেয়ে ফেললেও পুনরায় ধূমপান শুরু করবেন না।",
             "সিগারেট খাওয়ার তীব্র ইচ্ছা হলে ৫ থেকে ১০ মিনিট অপেক্ষা করুন,শ্বাস ব্যায়াম করুন দশ বার, ১ গ্লাস পানি পান করুন, যে কোন কাজে নিজেকে ব্যস্ত করে ফেলুন।"
         ]
+    },
+    {
+        "id": "bundled-bd-84821370-ed18-4245-8513-6db834be4a2f",
+        "country": "BD",
+        "name": "Hyperhidrosis ",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Solbion",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+0---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Uricon CR",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "0+0+1---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Sol. Dricare 20%",
+                "form": "",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "ঘুমানোর আগে শুকনো অবস্থায় আক্রান্ত স্থানে ৩ মাস লাগাবেন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "ঢিলা ঢালা সুতি কাপড় পরবেন।",
+            "ভাজাপোড়া খাবার এড়িয়ে চলবেন।",
+            "৭-৮ ঘন্টার নিরবিচ্ছিন্ন ঘুম নিশ্চিত করবেন।"
+        ]
     }
 ]
