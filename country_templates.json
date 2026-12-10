@@ -4030,5 +4030,60 @@
             "ভাজাপোড়া খাবার এড়িয়ে চলবেন।",
             "৭-৮ ঘন্টার নিরবিচ্ছিন্ন ঘুম নিশ্চিত করবেন।"
         ]
+    },
+    {
+        "id": "bundled-intl-687623ac-7222-439d-85ac-e7561c0d5348",
+        "country": "INTL",
+        "name": "Desire to overcome pornography and masturbation addiction.",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Finasteride",
+                "form": "Tab.",
+                "strength": "1 mg",
+                "morning": "1",
+                "afternoon": "",
+                "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "",
+                "unit": "Continue",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            },
+            {
+                "name": "Amitriptyline Hydrochloride",
+                "form": "Tab.",
+                "strength": "10 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Take 1 tablet orally after dinner, one hour before bedtime, for 3 months.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "Avoid watching pornography and sexually explicit content.",
+            "Gradually reduce and discontinue habitual masturbation, according to personal goals.",
+            "Avoid situations and activities that trigger unwanted sexual urges."
+        ]
     }
 ]
