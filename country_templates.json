@@ -4462,5 +4462,56 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-b005202d-f2b8-4fff-b457-352bb7617e2f",
+        "country": "BD",
+        "name": "RTI",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Cef-3",
+                "form": "Tab.",
+                "strength": "200 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার পর ৭ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Remmo ",
+                "form": "Tab.",
+                "strength": "20 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার আগে ৭ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
