@@ -4381,5 +4381,86 @@
             "অতিরিক্ত ওজন থাকলে ওজন কমাবেন।",
             "বিছানা থেকে ওঠার সময় প্রথমে একপাশে কাত হয়ে হাতের সাহায্যে উঠবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-b59c8958-9fa7-4d76-b348-9e6996219034",
+        "country": "BD",
+        "name": "Skin Ulcer",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Betaburn 0.25%",
+                "form": "Ointment.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "আক্রান্ত স্থানে দিনে ২-৩বার লাগিয়ে পরিষ্কার গজ দিয়ে ঢেকে রাখবেন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-f14ead08-811c-4af1-b340-ba57de1348d8",
+        "country": "BD",
+        "name": "Soft tissue infection",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Cef-3",
+                "form": "Tab.",
+                "strength": "200 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার পর ৭ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Remmo ",
+                "form": "Tab.",
+                "strength": "20 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার আগে ৭ দিন।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
