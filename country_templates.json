@@ -4513,5 +4513,60 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-1d472e43-1ff2-4ef6-a8e5-04fee03bdac3",
+        "country": "BD",
+        "name": "Vertigo",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Vergon",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+0+1---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Revert",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "1+1+1---খাবার পর ৩ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "হঠাৎ মাথা ঘোরানো বা শরীরের অবস্থান পরিবর্তন করা থেকে বিরত থাকবেন।",
+            "ঘুম থেকে ওঠার সময় প্রথমে বিছানায় কিছুক্ষণ বসে থেকে ধীরে ধীরে দাঁড়াবেন।",
+            "মাথা ঘোরানো শুরু হলে নিরাপদ স্থানে বসে বা শুয়ে পড়বেন।"
+        ]
     }
 ]
