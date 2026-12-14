@@ -4606,50 +4606,5 @@
             "দীর্ঘক্ষণ দাঁড়িয়ে থাকলে উপসর্গ বাড়লে মাঝে মাঝে বিশ্রাম নেবেন।",
             "যোনিপথে বেরিয়ে আসা অংশে ক্ষত, রক্তপাত বা প্রস্রাবের সমস্যা হলে দ্রুত চিকিৎসকের পরামর্শ নেবেন।"
         ]
-    },
-    {
-        "id": "bundled-bd-76f90905-fabb-4e26-b915-8de156770c73",
-        "country": "BD",
-        "name": "Take",
-        "keywords": "",
-        "medicines": [
-            {
-                "name": "Tak",
-                "form": "Syp.",
-                "strength": "50 mg/1 mL",
-                "morning": "1",
-                "afternoon": "",
-                "night": "1",
-                "customDose": "",
-                "meal": "After meal",
-                "duration": "4",
-                "unit": "Days",
-                "frequency": "",
-                "route": "",
-                "instructions": "",
-                "eligibility": "",
-                "optionGroup": "",
-                "weightBased": true,
-                "ingredient": "",
-                "country": "BD",
-                "bedtime": "",
-                "weightDoseRule": {
-                    "name": "Tak",
-                    "ingredient": "",
-                    "form": "Syp.",
-                    "strength": "50 mg/1 mL",
-                    "factor": "0.6",
-                    "maxSingle": "",
-                    "maxDaily": "",
-                    "increment": "",
-                    "reference": "",
-                    "factorMassUnit": "mg",
-                    "limitMode": "weight",
-                    "maxSinglePerKg": "",
-                    "maxDailyPerKg": ""
-                }
-            }
-        ],
-        "advicePoints": []
     }
 ]
