@@ -4645,8 +4645,8 @@
                     "reference": "",
                     "factorMassUnit": "mg",
                     "limitMode": "weight",
-                    "maxSinglePerKg": "1",
-                    "maxDailyPerKg": "3"
+                    "maxSinglePerKg": "",
+                    "maxDailyPerKg": ""
                 }
             }
         ],
