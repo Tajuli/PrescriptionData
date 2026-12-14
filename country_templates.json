@@ -4641,7 +4641,7 @@
                     "factor": "3",
                     "maxSingle": "",
                     "maxDaily": "",
-                    "increment": "",
+                    "increment": "0.1",
                     "reference": "",
                     "factorMassUnit": "mg",
                     "limitMode": "weight",
