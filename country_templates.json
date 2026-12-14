@@ -4606,5 +4606,50 @@
             "দীর্ঘক্ষণ দাঁড়িয়ে থাকলে উপসর্গ বাড়লে মাঝে মাঝে বিশ্রাম নেবেন।",
             "যোনিপথে বেরিয়ে আসা অংশে ক্ষত, রক্তপাত বা প্রস্রাবের সমস্যা হলে দ্রুত চিকিৎসকের পরামর্শ নেবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-db446d2a-ccb6-4d2d-b14f-b9113e5554c1",
+        "country": "BD",
+        "name": "Taj",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Check",
+                "form": "Syp.",
+                "strength": "200 mg/5 mL",
+                "morning": "1",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": true,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": "",
+                "weightDoseRule": {
+                    "name": "Check",
+                    "ingredient": "",
+                    "form": "Syp.",
+                    "strength": "200 mg/5 mL",
+                    "factor": "3",
+                    "maxSingle": "",
+                    "maxDaily": "",
+                    "increment": "",
+                    "reference": "",
+                    "factorMassUnit": "mg",
+                    "limitMode": "weight",
+                    "maxSinglePerKg": "",
+                    "maxDailyPerKg": ""
+                }
+            }
+        ],
+        "advicePoints": []
     }
 ]
