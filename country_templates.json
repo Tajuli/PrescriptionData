@@ -4651,5 +4651,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-c80b870c-f117-4dbe-a544-906fc0d247d6",
+        "country": "BD",
+        "name": "Test",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Check",
+                "form": "Tab.",
+                "strength": "250 mg",
+                "morning": "1",
+                "afternoon": "1",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "7",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
