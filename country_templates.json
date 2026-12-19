@@ -4845,5 +4845,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-5be79eb0-314d-49e8-b239-391e69c70a03",
+        "country": "BD",
+        "name": "Dark Elbo",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Retin A 0.05%",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "পরিষ্কার ও শুকনো ত্বকে রাতে পাতলা করে দিয়ে ঘুমাবেন, ৬ মাস চলবে।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
