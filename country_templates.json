@@ -4853,9 +4853,9 @@
         "keywords": "",
         "medicines": [
             {
-                "name": "Retin A 0.05%",
+                "name": "Retin A ",
                 "form": "Cream.",
-                "strength": "",
+                "strength": "0.05 %",
                 "morning": "",
                 "afternoon": "",
                 "night": "",
