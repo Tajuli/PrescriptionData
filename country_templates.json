@@ -4989,5 +4989,82 @@
             "শাকসবজি, ফলমূল, মাছ ও আঁশযুক্ত খাবার বেশি খাবেন।",
             "নিয়মিত রক্তচাপ পরিমাপ করে লিখে রাখবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-73b3fbc8-330e-4551-be8c-9b0fa4c68c6a",
+        "country": "BD",
+        "name": "Eczema",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Soneta",
+                "form": "Cream.",
+                "strength": "0.1 %",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "আক্রান্ত স্থানে রাতে পাতলা করে ১৪দিন লাগাবেন। ",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Emolent Plus",
+                "form": "Cream.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "প্রতিবার হাত ধোয়ার পরে আক্রান্ত স্থানে দিনে কমপক্ষে তিন থেকে চারবার লাগাবেন, চলবে।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Alcet",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "14",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "সুগন্ধিযুক্ত সাবান, প্রসাধনী ও ডিটারজেন্ট এড়িয়ে চলবেন।",
+            "গোসলের ৩ মিনিটের মধ্যে ময়েশ্চারাইজার ব্যবহার করবেন।",
+            "আক্রান্ত স্থান চুলকাবেন না।",
+            "ত্বক ভালো হয়ে গেলেও নিয়মিত ময়েশ্চারাইজার ব্যবহার করবেন।"
+        ]
     }
 ]
