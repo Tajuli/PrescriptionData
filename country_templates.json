@@ -4917,5 +4917,41 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-181ffd35-a235-4b8d-b53a-e578b7c7b14e",
+        "country": "BD",
+        "name": "Wants to lose weight",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Fitvit",
+                "form": "Cap.",
+                "strength": "",
+                "morning": "1",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "পরিমিত ও সুষম খাবার গ্রহণ করুন।",
+            "খাবারের প্লেটের অর্ধেক শাকসবজি, এক-চতুর্থাংশ প্রোটিন (মাছ, মাংস, ডিম, ডাল) এবং এক-চতুর্থাংশ ভাত বা রুটি রাখুন।",
+            "চিনি, মিষ্টি, কোমল পানীয়, ফাস্টফুড ও অতিরিক্ত তেলযুক্ত খাবার সীমিত করুন।",
+            "ধীরে ধীরে খাবার খান এবং অতিরিক্ত খাওয়া এড়িয়ে চলুন।",
+            "চিকিৎসকের পরামর্শ ছাড়া ওজন কমানোর ওষুধ গ্রহণ করবেন না।"
+        ]
     }
 ]
