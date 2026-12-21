@@ -5066,5 +5066,77 @@
             "আক্রান্ত স্থান চুলকাবেন না।",
             "ত্বক ভালো হয়ে গেলেও নিয়মিত ময়েশ্চারাইজার ব্যবহার করবেন।"
         ]
+    },
+    {
+        "id": "bundled-bd-b376b551-7dce-4bd8-931e-b293e15f3114",
+        "country": "BD",
+        "name": "Essential Tremor",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Indever",
+                "form": "Tab.",
+                "strength": "10 mg",
+                "morning": "1",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Perkinil",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "0.5",
+                "afternoon": "",
+                "night": "0.5",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "30",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Stemetil",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "1",
+                "afternoon": "1",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "30",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
