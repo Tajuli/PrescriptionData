@@ -5216,5 +5216,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-85d616d4-db3c-4036-bf75-da7c7b43e7bb",
+        "country": "BD",
+        "name": "Erectile Dysfunction ",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Erecta",
+                "form": "Tab.",
+                "strength": "50 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "মেলামেশার এক ঘন্টা আগে খাবেন। দিনে ম্যাক্সিমাম দুইটি ট্যাবলেট খেতে পারবেন। ",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
