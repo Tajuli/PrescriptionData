@@ -5358,5 +5358,77 @@
             "ডায়াবেটিস, উচ্চ রক্তচাপ ও রক্তের কোলেস্টেরল নিয়ন্ত্রণে রাখুন।",
             "চিকিৎসকের পরামর্শ ছাড়া যৌন উত্তেজক ওষুধ বা হারবাল ওষুধ সেবন করবেন না।"
         ]
+    },
+    {
+        "id": "bundled-bd-89abc83b-61ad-4798-adde-d23dcd577075",
+        "country": "BD",
+        "name": "Pregnant for 3months with common cold and runny nose with vomiting",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Dicilz Plus",
+                "form": "Tab.",
+                "strength": "10 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "(বমি ভাব হলে।) ",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Lumona",
+                "form": "Tab.",
+                "strength": "10 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "30",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            },
+            {
+                "name": "Bukof",
+                "form": "Syp.",
+                "strength": "",
+                "morning": "2 spoon (5 mL)",
+                "afternoon": "2 spoon (5 mL)",
+                "night": "2 spoon (5 mL)",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "10",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
