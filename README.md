@@ -36,3 +36,12 @@ Read the current snapshot and SHA, modify a draft, validate the full snapshot ag
 The Android client is intended to preserve local clinician edits and deletions. A new or modified default is not a patient-specific prescription; the treating clinician must assess suitability before use. Synchronization depends on the client version, network, and Android background scheduling.
 
 The initial data copies the existing app complaint catalog without adding unapproved medicines or advice.
+
+
+## Investigation catalogue (`investigations.json`)
+
+Independent from `country_templates.json`. Each entry contains `id` (stable, unique `investigation-<country>-<slug>`), `country` (ISO alpha-2 or `INTL`), `name` (the exact text inserted into Adv), `keywords` (abbreviations, full names and alternate search terms), and optional `category`. Names must be unique within a country (case insensitive). The initial catalogue has 413 entries each for Bangladesh and International; the two sets can be edited independently. Other countries can be populated by the admin. The list is a search lexicon, not disease-to-test guidance or an exhaustive guarantee of availability at every facility. No patient information belongs here.
+
+Prescription downloads and caches the latest validated file; failed downloads preserve the most recent valid offline cache. PrescriptionAdmin loads on launch, supports country-specific add/edit/delete in a saved local draft, and publishes the test file independently using its GitHub Contents SHA. Merge this data change before using the new clients.
+
+Initial coverage was informed by publicly described diagnostic service categories from [BRAC Healthcare](https://brachealthcare.com/diagnostics/), [Evercare Hospital Dhaka laboratory medicine](https://www.evercarebd.com/en/dhaka/specialities/lab-medicine), [Evercare radiology](https://www.evercarebd.com/en/dhaka/specialities/diagnostic-interventional-radiology), [icddr,b lab services](https://labservices.icddrb.org/test-index/about-us), and [Chevron Clinical Laboratory](https://chevronlab.com/about-us/). Entries are standardized search labels with original aliases; availability varies by facility and clinicians should review the catalogue.
