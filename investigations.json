@@ -1,0 +1,5784 @@
+[
+  {
+    "id": "investigation-bd-cbc",
+    "country": "BD",
+    "name": "CBC",
+    "keywords": "complete blood count hemogram full blood count FBC রক্তের পরীক্ষা",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-cbc-with-esr",
+    "country": "BD",
+    "name": "CBC with ESR",
+    "keywords": "complete blood count ESR full blood count",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-hb",
+    "country": "BD",
+    "name": "Hb%",
+    "keywords": "hemoglobin haemoglobin hb hemoglobin percentage",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-esr",
+    "country": "BD",
+    "name": "ESR",
+    "keywords": "erythrocyte sedimentation rate",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-total-wbc-count",
+    "country": "BD",
+    "name": "Total WBC Count",
+    "keywords": "white blood cell leukocyte count",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-differential-wbc-count",
+    "country": "BD",
+    "name": "Differential WBC Count",
+    "keywords": "DLC differential leucocyte count",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-platelet-count",
+    "country": "BD",
+    "name": "Platelet Count",
+    "keywords": "PLT thrombocyte",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-rbc-count",
+    "country": "BD",
+    "name": "RBC Count",
+    "keywords": "red blood cell erythrocyte count",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-hematocrit-pcv",
+    "country": "BD",
+    "name": "Hematocrit (PCV)",
+    "keywords": "packed cell volume HCT",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-reticulocyte-count",
+    "country": "BD",
+    "name": "Reticulocyte Count",
+    "keywords": "retic",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-pbf-peripheral-blood-film",
+    "country": "BD",
+    "name": "PBF (Peripheral Blood Film)",
+    "keywords": "blood smear peripheral blood picture PBP",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-blood-group-and-rh-typing",
+    "country": "BD",
+    "name": "Blood Group and Rh Typing",
+    "keywords": "ABO rhesus group রক্তের গ্রুপ",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-direct-coombs-test-dat",
+    "country": "BD",
+    "name": "Direct Coombs Test (DAT)",
+    "keywords": "direct antiglobulin test",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-indirect-coombs-test-iat",
+    "country": "BD",
+    "name": "Indirect Coombs Test (IAT)",
+    "keywords": "indirect antiglobulin test",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-hemoglobin-electrophoresis",
+    "country": "BD",
+    "name": "Hemoglobin Electrophoresis",
+    "keywords": "Hb electrophoresis thalassemia HPLC",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-hb-variant-analysis-hplc",
+    "country": "BD",
+    "name": "Hb Variant Analysis (HPLC)",
+    "keywords": "hemoglobinopathy haemoglobin HPLC",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-sickling-test",
+    "country": "BD",
+    "name": "Sickling Test",
+    "keywords": "sickle cell",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-g6pd-assay",
+    "country": "BD",
+    "name": "G6PD Assay",
+    "keywords": "glucose 6 phosphate dehydrogenase",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-bone-marrow-aspiration",
+    "country": "BD",
+    "name": "Bone Marrow Aspiration",
+    "keywords": "BMA",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-bone-marrow-trephine-biopsy",
+    "country": "BD",
+    "name": "Bone Marrow Trephine Biopsy",
+    "keywords": "BM biopsy",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-iron-profile",
+    "country": "BD",
+    "name": "Iron Profile",
+    "keywords": "serum iron ferritin TIBC transferrin saturation",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-s-ferritin",
+    "country": "BD",
+    "name": "S. Ferritin",
+    "keywords": "ferritin",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-s-iron",
+    "country": "BD",
+    "name": "S. Iron",
+    "keywords": "serum iron",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-tibc",
+    "country": "BD",
+    "name": "TIBC",
+    "keywords": "total iron binding capacity",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-transferrin-saturation",
+    "country": "BD",
+    "name": "Transferrin Saturation",
+    "keywords": "TSAT",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-blood-cross-matching",
+    "country": "BD",
+    "name": "Blood Cross Matching",
+    "keywords": "crossmatch compatibility",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-bd-pt-with-inr",
+    "country": "BD",
+    "name": "PT with INR",
+    "keywords": "prothrombin time international normalized ratio",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-aptt",
+    "country": "BD",
+    "name": "APTT",
+    "keywords": "activated partial thromboplastin time",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-d-dimer",
+    "country": "BD",
+    "name": "D-dimer",
+    "keywords": "d dimer fibrin degradation",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-fibrinogen",
+    "country": "BD",
+    "name": "Fibrinogen",
+    "keywords": "factor I",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-thrombin-time",
+    "country": "BD",
+    "name": "Thrombin Time",
+    "keywords": "TT",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-bleeding-time",
+    "country": "BD",
+    "name": "Bleeding Time",
+    "keywords": "BT",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-clotting-time",
+    "country": "BD",
+    "name": "Clotting Time",
+    "keywords": "CT",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-factor-viii-assay",
+    "country": "BD",
+    "name": "Factor VIII Assay",
+    "keywords": "factor 8",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-factor-ix-assay",
+    "country": "BD",
+    "name": "Factor IX Assay",
+    "keywords": "factor 9",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-protein-c-activity",
+    "country": "BD",
+    "name": "Protein C Activity",
+    "keywords": "protein c",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-protein-s-activity",
+    "country": "BD",
+    "name": "Protein S Activity",
+    "keywords": "protein s",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-antithrombin-iii",
+    "country": "BD",
+    "name": "Antithrombin III",
+    "keywords": "AT III",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-lupus-anticoagulant",
+    "country": "BD",
+    "name": "Lupus Anticoagulant",
+    "keywords": "LA",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-bd-fbs",
+    "country": "BD",
+    "name": "FBS",
+    "keywords": "fasting blood sugar fasting blood glucose FPG fasting plasma glucose",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-rbs",
+    "country": "BD",
+    "name": "RBS",
+    "keywords": "random blood sugar random blood glucose RPG",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-2-hours-abf",
+    "country": "BD",
+    "name": "2 Hours ABF",
+    "keywords": "2 hour after breakfast post breakfast glucose",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-2-hours-ppbs",
+    "country": "BD",
+    "name": "2 Hours PPBS",
+    "keywords": "postprandial blood sugar post meal glucose 2HPP",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-ogtt",
+    "country": "BD",
+    "name": "OGTT",
+    "keywords": "oral glucose tolerance test GTT",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-hba1c",
+    "country": "BD",
+    "name": "HbA1c",
+    "keywords": "glycosylated glycated hemoglobin A1C",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-fructosamine",
+    "country": "BD",
+    "name": "S. Fructosamine",
+    "keywords": "fructosamine",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-lipid-profile",
+    "country": "BD",
+    "name": "Lipid Profile",
+    "keywords": "cholesterol triglyceride HDL LDL fasting lipid",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-total-cholesterol",
+    "country": "BD",
+    "name": "S. Total Cholesterol",
+    "keywords": "total cholesterol",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-triglycerides",
+    "country": "BD",
+    "name": "S. Triglycerides",
+    "keywords": "TG triglyceride",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-hdl-cholesterol",
+    "country": "BD",
+    "name": "S. HDL Cholesterol",
+    "keywords": "HDL C",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-ldl-cholesterol",
+    "country": "BD",
+    "name": "S. LDL Cholesterol",
+    "keywords": "LDL C",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-vldl-cholesterol",
+    "country": "BD",
+    "name": "S. VLDL Cholesterol",
+    "keywords": "VLDL C",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-lft-liver-function-test",
+    "country": "BD",
+    "name": "LFT (Liver Function Test)",
+    "keywords": "liver profile hepatic function",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-bilirubin-total",
+    "country": "BD",
+    "name": "S. Bilirubin (Total)",
+    "keywords": "total bilirubin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-bilirubin-direct",
+    "country": "BD",
+    "name": "S. Bilirubin (Direct)",
+    "keywords": "conjugated bilirubin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-bilirubin-indirect",
+    "country": "BD",
+    "name": "S. Bilirubin (Indirect)",
+    "keywords": "unconjugated bilirubin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-sgpt-alt",
+    "country": "BD",
+    "name": "SGPT (ALT)",
+    "keywords": "alanine aminotransferase liver enzyme",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-sgot-ast",
+    "country": "BD",
+    "name": "SGOT (AST)",
+    "keywords": "aspartate aminotransferase liver enzyme",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-alkaline-phosphatase-alp",
+    "country": "BD",
+    "name": "S. Alkaline Phosphatase (ALP)",
+    "keywords": "alkaline phosphatase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-ggt",
+    "country": "BD",
+    "name": "S. GGT",
+    "keywords": "gamma glutamyl transferase gamma gt",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-albumin",
+    "country": "BD",
+    "name": "S. Albumin",
+    "keywords": "albumin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-total-protein",
+    "country": "BD",
+    "name": "S. Total Protein",
+    "keywords": "TP total protein albumin globulin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-globulin",
+    "country": "BD",
+    "name": "S. Globulin",
+    "keywords": "globulin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-a-g-ratio",
+    "country": "BD",
+    "name": "A/G Ratio",
+    "keywords": "albumin globulin ratio",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-kft-kidney-function-test",
+    "country": "BD",
+    "name": "KFT (Kidney Function Test)",
+    "keywords": "RFT renal function test renal profile",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-creatinine",
+    "country": "BD",
+    "name": "S. Creatinine",
+    "keywords": "creatinine renal kidney",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-blood-urea",
+    "country": "BD",
+    "name": "Blood Urea",
+    "keywords": "urea",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-bun",
+    "country": "BD",
+    "name": "BUN",
+    "keywords": "blood urea nitrogen",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-egfr",
+    "country": "BD",
+    "name": "eGFR",
+    "keywords": "estimated glomerular filtration rate",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-creatinine-clearance",
+    "country": "BD",
+    "name": "Creatinine Clearance",
+    "keywords": "CrCl 24 hour urine",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-uric-acid",
+    "country": "BD",
+    "name": "S. Uric Acid",
+    "keywords": "uric acid urate",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-electrolytes",
+    "country": "BD",
+    "name": "S. Electrolytes",
+    "keywords": "sodium potassium chloride bicarbonate",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-sodium-na",
+    "country": "BD",
+    "name": "S. Sodium (Na)",
+    "keywords": "sodium",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-potassium-k",
+    "country": "BD",
+    "name": "S. Potassium (K)",
+    "keywords": "potassium",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-chloride-cl",
+    "country": "BD",
+    "name": "S. Chloride (Cl)",
+    "keywords": "chloride",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-bicarbonate",
+    "country": "BD",
+    "name": "S. Bicarbonate",
+    "keywords": "HCO3",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-calcium",
+    "country": "BD",
+    "name": "S. Calcium",
+    "keywords": "serum calcium total",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-ionized-calcium",
+    "country": "BD",
+    "name": "S. Ionized Calcium",
+    "keywords": "free calcium",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-phosphate",
+    "country": "BD",
+    "name": "S. Phosphate",
+    "keywords": "phosphorus phosphate",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-magnesium",
+    "country": "BD",
+    "name": "S. Magnesium",
+    "keywords": "magnesium Mg",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-amylase",
+    "country": "BD",
+    "name": "S. Amylase",
+    "keywords": "amylase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-lipase",
+    "country": "BD",
+    "name": "S. Lipase",
+    "keywords": "lipase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-ldh",
+    "country": "BD",
+    "name": "S. LDH",
+    "keywords": "lactate dehydrogenase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-lactate",
+    "country": "BD",
+    "name": "S. Lactate",
+    "keywords": "lactic acid",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-cpk-ck",
+    "country": "BD",
+    "name": "S. CPK (CK)",
+    "keywords": "creatine phosphokinase creatine kinase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-ck-mb",
+    "country": "BD",
+    "name": "CK-MB",
+    "keywords": "creatine kinase MB",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-troponin-i",
+    "country": "BD",
+    "name": "Troponin I",
+    "keywords": "cardiac troponin I cTnI",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-troponin-t",
+    "country": "BD",
+    "name": "Troponin T",
+    "keywords": "cardiac troponin T cTnT",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-nt-probnp",
+    "country": "BD",
+    "name": "NT-proBNP",
+    "keywords": "N terminal pro b type natriuretic peptide",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-bnp",
+    "country": "BD",
+    "name": "BNP",
+    "keywords": "brain natriuretic peptide",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-abg-arterial-blood-gas",
+    "country": "BD",
+    "name": "ABG (Arterial Blood Gas)",
+    "keywords": "arterial blood gas",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-vbg-venous-blood-gas",
+    "country": "BD",
+    "name": "VBG (Venous Blood Gas)",
+    "keywords": "venous blood gas",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-osmolality",
+    "country": "BD",
+    "name": "S. Osmolality",
+    "keywords": "serum osmolarity",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-urine-osmolality",
+    "country": "BD",
+    "name": "Urine Osmolality",
+    "keywords": "urine osmolarity",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-ammonia",
+    "country": "BD",
+    "name": "S. Ammonia",
+    "keywords": "ammonia",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-ceruloplasmin",
+    "country": "BD",
+    "name": "S. Ceruloplasmin",
+    "keywords": "ceruloplasmin copper",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-copper",
+    "country": "BD",
+    "name": "S. Copper",
+    "keywords": "copper",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-zinc",
+    "country": "BD",
+    "name": "S. Zinc",
+    "keywords": "zinc",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-blood-lead-level",
+    "country": "BD",
+    "name": "Blood Lead Level",
+    "keywords": "lead toxicity Pb",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-homocysteine",
+    "country": "BD",
+    "name": "S. Homocysteine",
+    "keywords": "homocysteine",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-bd-s-tsh",
+    "country": "BD",
+    "name": "S. TSH",
+    "keywords": "thyroid stimulating hormone tsh",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-ft4",
+    "country": "BD",
+    "name": "S. FT4",
+    "keywords": "free T4 free thyroxine",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-ft3",
+    "country": "BD",
+    "name": "S. FT3",
+    "keywords": "free T3 free triiodothyronine",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-t4",
+    "country": "BD",
+    "name": "S. T4",
+    "keywords": "total thyroxine",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-t3",
+    "country": "BD",
+    "name": "S. T3",
+    "keywords": "total triiodothyronine",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-thyroid-function-test-tft",
+    "country": "BD",
+    "name": "Thyroid Function Test (TFT)",
+    "keywords": "thyroid profile TSH FT4 FT3",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-anti-tpo-antibody",
+    "country": "BD",
+    "name": "Anti-TPO Antibody",
+    "keywords": "thyroid peroxidase antibody",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-anti-thyroglobulin-antibody",
+    "country": "BD",
+    "name": "Anti-Thyroglobulin Antibody",
+    "keywords": "anti TG",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-tsh-receptor-antibody-trab",
+    "country": "BD",
+    "name": "TSH Receptor Antibody (TRAb)",
+    "keywords": "thyrotropin receptor antibody",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-pth",
+    "country": "BD",
+    "name": "S. PTH",
+    "keywords": "parathyroid hormone intact PTH",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-cortisol-morning",
+    "country": "BD",
+    "name": "S. Cortisol (Morning)",
+    "keywords": "cortisol AM",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-cortisol-evening",
+    "country": "BD",
+    "name": "S. Cortisol (Evening)",
+    "keywords": "cortisol PM",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-plasma-acth",
+    "country": "BD",
+    "name": "Plasma ACTH",
+    "keywords": "adrenocorticotropic hormone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-insulin-fasting",
+    "country": "BD",
+    "name": "S. Insulin (Fasting)",
+    "keywords": "fasting insulin",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-c-peptide",
+    "country": "BD",
+    "name": "S. C-Peptide",
+    "keywords": "c peptide",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-prolactin",
+    "country": "BD",
+    "name": "S. Prolactin",
+    "keywords": "PRL",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-fsh",
+    "country": "BD",
+    "name": "S. FSH",
+    "keywords": "follicle stimulating hormone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-lh",
+    "country": "BD",
+    "name": "S. LH",
+    "keywords": "luteinizing hormone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-testosterone-total",
+    "country": "BD",
+    "name": "S. Testosterone (Total)",
+    "keywords": "total testosterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-free-testosterone",
+    "country": "BD",
+    "name": "S. Free Testosterone",
+    "keywords": "free testosterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-estradiol-e2",
+    "country": "BD",
+    "name": "S. Estradiol (E2)",
+    "keywords": "estrogen oestradiol",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-progesterone",
+    "country": "BD",
+    "name": "S. Progesterone",
+    "keywords": "progesterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-dhea-s",
+    "country": "BD",
+    "name": "S. DHEA-S",
+    "keywords": "dehydroepiandrosterone sulfate",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-shbg",
+    "country": "BD",
+    "name": "S. SHBG",
+    "keywords": "sex hormone binding globulin",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-amh",
+    "country": "BD",
+    "name": "S. AMH",
+    "keywords": "anti mullerian hormone ovarian reserve",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-beta-hcg",
+    "country": "BD",
+    "name": "S. Beta-hCG",
+    "keywords": "beta human chorionic gonadotropin pregnancy bhcg",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-growth-hormone",
+    "country": "BD",
+    "name": "S. Growth Hormone",
+    "keywords": "GH",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-igf-1",
+    "country": "BD",
+    "name": "S. IGF-1",
+    "keywords": "insulin like growth factor 1",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-aldosterone",
+    "country": "BD",
+    "name": "S. Aldosterone",
+    "keywords": "aldosterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-plasma-renin-activity",
+    "country": "BD",
+    "name": "Plasma Renin Activity",
+    "keywords": "renin",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-17-oh-progesterone",
+    "country": "BD",
+    "name": "S. 17-OH Progesterone",
+    "keywords": "17 hydroxyprogesterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-25-oh-vitamin-d",
+    "country": "BD",
+    "name": "25-OH Vitamin D",
+    "keywords": "vitamin D 25 hydroxy vitamin d3",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-vitamin-b12",
+    "country": "BD",
+    "name": "S. Vitamin B12",
+    "keywords": "cobalamin B12",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-folate",
+    "country": "BD",
+    "name": "S. Folate",
+    "keywords": "folic acid vitamin B9",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-bd-s-vitamin-a",
+    "country": "BD",
+    "name": "S. Vitamin A",
+    "keywords": "retinol",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-bd-s-vitamin-e",
+    "country": "BD",
+    "name": "S. Vitamin E",
+    "keywords": "tocopherol",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-bd-s-vitamin-b1",
+    "country": "BD",
+    "name": "S. Vitamin B1",
+    "keywords": "thiamine",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-bd-s-vitamin-b6",
+    "country": "BD",
+    "name": "S. Vitamin B6",
+    "keywords": "pyridoxine",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-bd-methylmalonic-acid",
+    "country": "BD",
+    "name": "Methylmalonic Acid",
+    "keywords": "MMA",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-bd-crp",
+    "country": "BD",
+    "name": "CRP",
+    "keywords": "C reactive protein",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-hs-crp",
+    "country": "BD",
+    "name": "hs-CRP",
+    "keywords": "high sensitivity c reactive protein",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-ra-factor",
+    "country": "BD",
+    "name": "RA Factor",
+    "keywords": "rheumatoid factor RF",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-anti-ccp-antibody",
+    "country": "BD",
+    "name": "Anti-CCP Antibody",
+    "keywords": "cyclic citrullinated peptide",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-ana",
+    "country": "BD",
+    "name": "ANA",
+    "keywords": "antinuclear antibody",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-anti-dsdna",
+    "country": "BD",
+    "name": "Anti-dsDNA",
+    "keywords": "double stranded DNA antibody",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-ana-profile-ena",
+    "country": "BD",
+    "name": "ANA Profile (ENA)",
+    "keywords": "extractable nuclear antigen",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-anca-profile",
+    "country": "BD",
+    "name": "ANCA Profile",
+    "keywords": "c ANCA p ANCA MPO PR3",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-complement-c3",
+    "country": "BD",
+    "name": "Complement C3",
+    "keywords": "C3",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-complement-c4",
+    "country": "BD",
+    "name": "Complement C4",
+    "keywords": "C4",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-s-ige-total",
+    "country": "BD",
+    "name": "S. IgE (Total)",
+    "keywords": "total immunoglobulin E allergy",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-specific-ige",
+    "country": "BD",
+    "name": "Specific IgE",
+    "keywords": "allergen specific immunoglobulin E",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-s-igg",
+    "country": "BD",
+    "name": "S. IgG",
+    "keywords": "immunoglobulin G",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-s-igm",
+    "country": "BD",
+    "name": "S. IgM",
+    "keywords": "immunoglobulin M",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-s-iga",
+    "country": "BD",
+    "name": "S. IgA",
+    "keywords": "immunoglobulin A",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-anti-ttg-iga",
+    "country": "BD",
+    "name": "Anti-tTG IgA",
+    "keywords": "tissue transglutaminase celiac",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-anti-ttg-igg",
+    "country": "BD",
+    "name": "Anti-tTG IgG",
+    "keywords": "tissue transglutaminase",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-aso-titre",
+    "country": "BD",
+    "name": "ASO Titre",
+    "keywords": "antistreptolysin O",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-procalcitonin",
+    "country": "BD",
+    "name": "Procalcitonin",
+    "keywords": "PCT",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-serum-protein-electrophoresis-spep",
+    "country": "BD",
+    "name": "Serum Protein Electrophoresis (SPEP)",
+    "keywords": "protein electrophoresis",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-immunofixation-electrophoresis",
+    "country": "BD",
+    "name": "Immunofixation Electrophoresis",
+    "keywords": "IFE",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-serum-free-light-chains",
+    "country": "BD",
+    "name": "Serum Free Light Chains",
+    "keywords": "kappa lambda FLC",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-anti-gbm-antibody",
+    "country": "BD",
+    "name": "Anti-GBM Antibody",
+    "keywords": "glomerular basement membrane",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-anticardiolipin-antibody",
+    "country": "BD",
+    "name": "Anticardiolipin Antibody",
+    "keywords": "ACL",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-beta-2-glycoprotein-i-antibody",
+    "country": "BD",
+    "name": "Beta-2 Glycoprotein I Antibody",
+    "keywords": "antiphospholipid",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-hla-b27",
+    "country": "BD",
+    "name": "HLA-B27",
+    "keywords": "HLA B27",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-bd-hbsag",
+    "country": "BD",
+    "name": "HBsAg",
+    "keywords": "hepatitis B surface antigen",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-anti-hbs",
+    "country": "BD",
+    "name": "Anti-HBs",
+    "keywords": "hepatitis B surface antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-hbeag",
+    "country": "BD",
+    "name": "HBeAg",
+    "keywords": "hepatitis B e antigen",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-anti-hbe",
+    "country": "BD",
+    "name": "Anti-HBe",
+    "keywords": "hepatitis B e antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-anti-hbc-total",
+    "country": "BD",
+    "name": "Anti-HBc (Total)",
+    "keywords": "hepatitis B core antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-anti-hbc-igm",
+    "country": "BD",
+    "name": "Anti-HBc IgM",
+    "keywords": "hepatitis B core IgM",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-hbv-dna-pcr",
+    "country": "BD",
+    "name": "HBV DNA (PCR)",
+    "keywords": "hepatitis B viral load",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-anti-hcv",
+    "country": "BD",
+    "name": "Anti-HCV",
+    "keywords": "hepatitis C antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-hcv-rna-pcr",
+    "country": "BD",
+    "name": "HCV RNA (PCR)",
+    "keywords": "hepatitis C viral load",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-anti-hav-igm",
+    "country": "BD",
+    "name": "Anti-HAV IgM",
+    "keywords": "hepatitis A antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-anti-hev-igm",
+    "country": "BD",
+    "name": "Anti-HEV IgM",
+    "keywords": "hepatitis E antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-hiv-1-2-ag-ab",
+    "country": "BD",
+    "name": "HIV 1 & 2 Ag/Ab",
+    "keywords": "HIV screening",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-hiv-rna-pcr",
+    "country": "BD",
+    "name": "HIV RNA (PCR)",
+    "keywords": "HIV viral load",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-cd4-count",
+    "country": "BD",
+    "name": "CD4 Count",
+    "keywords": "CD4 T lymphocyte",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-dengue-ns1-antigen",
+    "country": "BD",
+    "name": "Dengue NS1 Antigen",
+    "keywords": "dengue NS1 ডেঙ্গু",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-dengue-igm",
+    "country": "BD",
+    "name": "Dengue IgM",
+    "keywords": "dengue antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-dengue-igg",
+    "country": "BD",
+    "name": "Dengue IgG",
+    "keywords": "dengue antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-dengue-rt-pcr",
+    "country": "BD",
+    "name": "Dengue RT-PCR",
+    "keywords": "dengue PCR",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-chikungunya-igm",
+    "country": "BD",
+    "name": "Chikungunya IgM",
+    "keywords": "chikungunya antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-malaria-parasite-mp",
+    "country": "BD",
+    "name": "Malaria Parasite (MP)",
+    "keywords": "malaria blood film thick thin smear",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-malaria-antigen-ict",
+    "country": "BD",
+    "name": "Malaria Antigen (ICT)",
+    "keywords": "malaria rapid diagnostic test RDT",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-filaria-antigen-ict",
+    "country": "BD",
+    "name": "Filaria Antigen (ICT)",
+    "keywords": "filariasis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-kala-azar-rk39",
+    "country": "BD",
+    "name": "Kala-azar rK39",
+    "keywords": "visceral leishmaniasis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-widal-test",
+    "country": "BD",
+    "name": "Widal Test",
+    "keywords": "Salmonella typhi agglutination",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-typhoid-igm",
+    "country": "BD",
+    "name": "Typhoid IgM",
+    "keywords": "typhoid antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-vdrl",
+    "country": "BD",
+    "name": "VDRL",
+    "keywords": "syphilis screening",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-rpr",
+    "country": "BD",
+    "name": "RPR",
+    "keywords": "rapid plasma reagin syphilis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-tpha",
+    "country": "BD",
+    "name": "TPHA",
+    "keywords": "treponema pallidum hemagglutination",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-tppa",
+    "country": "BD",
+    "name": "TPPA",
+    "keywords": "treponema pallidum particle agglutination",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-mantoux-test-mt",
+    "country": "BD",
+    "name": "Mantoux Test (MT)",
+    "keywords": "tuberculin skin test PPD",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-quantiferon-tb-gold",
+    "country": "BD",
+    "name": "QuantiFERON-TB Gold",
+    "keywords": "IGRA interferon gamma release assay",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-genexpert-mtb-rif",
+    "country": "BD",
+    "name": "GeneXpert MTB/RIF",
+    "keywords": "Xpert tuberculosis rifampicin",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-sputum-for-afb",
+    "country": "BD",
+    "name": "Sputum for AFB",
+    "keywords": "acid fast bacilli TB smear",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-tb-culture",
+    "country": "BD",
+    "name": "TB Culture",
+    "keywords": "mycobacterial culture",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-h-pylori-stool-antigen",
+    "country": "BD",
+    "name": "H. pylori Stool Antigen",
+    "keywords": "helicobacter pylori stool antigen",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-h-pylori-urea-breath-test",
+    "country": "BD",
+    "name": "H. pylori Urea Breath Test",
+    "keywords": "helicobacter pylori UBT",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-anti-h-pylori-igg",
+    "country": "BD",
+    "name": "Anti-H. pylori IgG",
+    "keywords": "helicobacter pylori antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-sars-cov-2-rt-pcr",
+    "country": "BD",
+    "name": "SARS-CoV-2 RT-PCR",
+    "keywords": "COVID coronavirus PCR",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-sars-cov-2-antigen",
+    "country": "BD",
+    "name": "SARS-CoV-2 Antigen",
+    "keywords": "COVID rapid antigen",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-influenza-a-b-pcr",
+    "country": "BD",
+    "name": "Influenza A/B PCR",
+    "keywords": "flu PCR",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-rsv-antigen",
+    "country": "BD",
+    "name": "RSV Antigen",
+    "keywords": "respiratory syncytial virus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-leptospira-igm",
+    "country": "BD",
+    "name": "Leptospira IgM",
+    "keywords": "leptospirosis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-brucella-antibody",
+    "country": "BD",
+    "name": "Brucella Antibody",
+    "keywords": "brucellosis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-toxoplasma-igg",
+    "country": "BD",
+    "name": "Toxoplasma IgG",
+    "keywords": "toxoplasmosis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-toxoplasma-igm",
+    "country": "BD",
+    "name": "Toxoplasma IgM",
+    "keywords": "toxoplasmosis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-rubella-igg",
+    "country": "BD",
+    "name": "Rubella IgG",
+    "keywords": "rubella immunity",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-rubella-igm",
+    "country": "BD",
+    "name": "Rubella IgM",
+    "keywords": "rubella",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-cmv-igg",
+    "country": "BD",
+    "name": "CMV IgG",
+    "keywords": "cytomegalovirus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-cmv-igm",
+    "country": "BD",
+    "name": "CMV IgM",
+    "keywords": "cytomegalovirus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-hsv-igg",
+    "country": "BD",
+    "name": "HSV IgG",
+    "keywords": "herpes simplex virus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-hsv-pcr",
+    "country": "BD",
+    "name": "HSV PCR",
+    "keywords": "herpes simplex virus DNA",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-ebv-vca-igm",
+    "country": "BD",
+    "name": "EBV VCA IgM",
+    "keywords": "Epstein Barr virus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-rotavirus-antigen",
+    "country": "BD",
+    "name": "Rotavirus Antigen",
+    "keywords": "rotavirus stool",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-stool-giardia-antigen",
+    "country": "BD",
+    "name": "Stool Giardia Antigen",
+    "keywords": "giardiasis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-stool-entamoeba-antigen",
+    "country": "BD",
+    "name": "Stool Entamoeba Antigen",
+    "keywords": "amoebiasis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-bd-blood-c-s",
+    "country": "BD",
+    "name": "Blood C/S",
+    "keywords": "blood culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-urine-c-s",
+    "country": "BD",
+    "name": "Urine C/S",
+    "keywords": "urine culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-stool-c-s",
+    "country": "BD",
+    "name": "Stool C/S",
+    "keywords": "stool culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-sputum-c-s",
+    "country": "BD",
+    "name": "Sputum C/S",
+    "keywords": "sputum culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-throat-swab-c-s",
+    "country": "BD",
+    "name": "Throat Swab C/S",
+    "keywords": "throat culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-nasal-swab-c-s",
+    "country": "BD",
+    "name": "Nasal Swab C/S",
+    "keywords": "nasal culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-pus-c-s",
+    "country": "BD",
+    "name": "Pus C/S",
+    "keywords": "pus culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-wound-swab-c-s",
+    "country": "BD",
+    "name": "Wound Swab C/S",
+    "keywords": "wound culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-ear-swab-c-s",
+    "country": "BD",
+    "name": "Ear Swab C/S",
+    "keywords": "ear culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-high-vaginal-swab-c-s",
+    "country": "BD",
+    "name": "High Vaginal Swab C/S",
+    "keywords": "HVS culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-cervical-swab-c-s",
+    "country": "BD",
+    "name": "Cervical Swab C/S",
+    "keywords": "endocervical culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-urethral-swab-c-s",
+    "country": "BD",
+    "name": "Urethral Swab C/S",
+    "keywords": "urethral culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-semen-c-s",
+    "country": "BD",
+    "name": "Semen C/S",
+    "keywords": "semen culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-csf-c-s",
+    "country": "BD",
+    "name": "CSF C/S",
+    "keywords": "cerebrospinal fluid culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-body-fluid-c-s",
+    "country": "BD",
+    "name": "Body Fluid C/S",
+    "keywords": "fluid culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-gram-stain",
+    "country": "BD",
+    "name": "Gram Stain",
+    "keywords": "gram staining microscopy",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-koh-preparation",
+    "country": "BD",
+    "name": "KOH Preparation",
+    "keywords": "skin scraping fungal microscopy potassium hydroxide",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-fungal-culture",
+    "country": "BD",
+    "name": "Fungal Culture",
+    "keywords": "fungus dermatophyte culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-chlamydia-trachomatis-naat",
+    "country": "BD",
+    "name": "Chlamydia trachomatis NAAT",
+    "keywords": "chlamydia PCR",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-neisseria-gonorrhoeae-naat",
+    "country": "BD",
+    "name": "Neisseria gonorrhoeae NAAT",
+    "keywords": "gonorrhea PCR",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-bd-urine-r-m-e",
+    "country": "BD",
+    "name": "Urine R/M/E",
+    "keywords": "urine routine microscopic examination urinalysis urine RE RME প্রস্রাব",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-urine-albumin",
+    "country": "BD",
+    "name": "Urine Albumin",
+    "keywords": "urine protein dipstick",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-urine-acr",
+    "country": "BD",
+    "name": "Urine ACR",
+    "keywords": "albumin creatinine ratio microalbuminuria UACR",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-urine-pcr-protein-creatinine-ratio",
+    "country": "BD",
+    "name": "Urine PCR (Protein/Creatinine Ratio)",
+    "keywords": "UPCR urine protein creatinine ratio",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-24-hour-urinary-protein",
+    "country": "BD",
+    "name": "24-hour Urinary Protein",
+    "keywords": "24h urine protein",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-24-hour-urinary-calcium",
+    "country": "BD",
+    "name": "24-hour Urinary Calcium",
+    "keywords": "urine calcium",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-24-hour-urinary-creatinine",
+    "country": "BD",
+    "name": "24-hour Urinary Creatinine",
+    "keywords": "urinary creatinine",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-urine-electrolytes",
+    "country": "BD",
+    "name": "Urine Electrolytes",
+    "keywords": "urine sodium potassium chloride",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-urine-ketone",
+    "country": "BD",
+    "name": "Urine Ketone",
+    "keywords": "ketones",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-urine-pregnancy-test-upt",
+    "country": "BD",
+    "name": "Urine Pregnancy Test (UPT)",
+    "keywords": "urine hCG pregnancy",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-stool-r-m-e",
+    "country": "BD",
+    "name": "Stool R/M/E",
+    "keywords": "stool routine microscopic examination stool RE RME feces মল",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-stool-occult-blood-fobt",
+    "country": "BD",
+    "name": "Stool Occult Blood (FOBT)",
+    "keywords": "fecal occult blood FIT",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-fecal-immunochemical-test-fit",
+    "country": "BD",
+    "name": "Fecal Immunochemical Test (FIT)",
+    "keywords": "stool occult blood immunochemical",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-stool-calprotectin",
+    "country": "BD",
+    "name": "Stool Calprotectin",
+    "keywords": "fecal calprotectin",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-stool-reducing-substance",
+    "country": "BD",
+    "name": "Stool Reducing Substance",
+    "keywords": "reducing sugar",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-stool-for-ova-and-parasites",
+    "country": "BD",
+    "name": "Stool for Ova and Parasites",
+    "keywords": "O&P stool parasite",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-semen-analysis",
+    "country": "BD",
+    "name": "Semen Analysis",
+    "keywords": "seminal fluid examination sperm count",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-csf-r-m-e",
+    "country": "BD",
+    "name": "CSF R/M/E",
+    "keywords": "cerebrospinal fluid microscopy",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-csf-protein-and-glucose",
+    "country": "BD",
+    "name": "CSF Protein and Glucose",
+    "keywords": "CSF chemistry",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-ascitic-fluid-analysis",
+    "country": "BD",
+    "name": "Ascitic Fluid Analysis",
+    "keywords": "ascitic fluid cell count protein albumin",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-pleural-fluid-analysis",
+    "country": "BD",
+    "name": "Pleural Fluid Analysis",
+    "keywords": "pleural fluid cell count glucose LDH protein",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-synovial-fluid-analysis",
+    "country": "BD",
+    "name": "Synovial Fluid Analysis",
+    "keywords": "joint fluid crystals cell count",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-bd-histopathology-biopsy",
+    "country": "BD",
+    "name": "Histopathology (Biopsy)",
+    "keywords": "tissue biopsy histology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-bd-fnac",
+    "country": "BD",
+    "name": "FNAC",
+    "keywords": "fine needle aspiration cytology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-bd-pap-smear",
+    "country": "BD",
+    "name": "Pap Smear",
+    "keywords": "cervical cytology Papanicolaou",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-bd-liquid-based-cytology-lbc",
+    "country": "BD",
+    "name": "Liquid Based Cytology (LBC)",
+    "keywords": "cervical cytology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-bd-hpv-dna-test",
+    "country": "BD",
+    "name": "HPV DNA Test",
+    "keywords": "human papillomavirus cervical",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-bd-immunohistochemistry-ihc",
+    "country": "BD",
+    "name": "Immunohistochemistry (IHC)",
+    "keywords": "immunostaining",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-bd-cytology-of-body-fluid",
+    "country": "BD",
+    "name": "Cytology of Body Fluid",
+    "keywords": "malignant cells fluid cytology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-bd-skin-biopsy",
+    "country": "BD",
+    "name": "Skin Biopsy",
+    "keywords": "dermatopathology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-bd-renal-biopsy-histopathology",
+    "country": "BD",
+    "name": "Renal Biopsy Histopathology",
+    "keywords": "kidney biopsy",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-bd-s-psa-total",
+    "country": "BD",
+    "name": "S. PSA (Total)",
+    "keywords": "prostate specific antigen",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-s-free-psa",
+    "country": "BD",
+    "name": "S. Free PSA",
+    "keywords": "free prostate specific antigen",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-afp",
+    "country": "BD",
+    "name": "AFP",
+    "keywords": "alpha fetoprotein",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-cea",
+    "country": "BD",
+    "name": "CEA",
+    "keywords": "carcinoembryonic antigen",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-ca-125",
+    "country": "BD",
+    "name": "CA-125",
+    "keywords": "cancer antigen 125",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-ca-19-9",
+    "country": "BD",
+    "name": "CA 19-9",
+    "keywords": "carbohydrate antigen 19 9",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-ca-15-3",
+    "country": "BD",
+    "name": "CA 15-3",
+    "keywords": "cancer antigen 15 3",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-beta-2-microglobulin",
+    "country": "BD",
+    "name": "Beta-2 Microglobulin",
+    "keywords": "B2M",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-s-calcitonin",
+    "country": "BD",
+    "name": "S. Calcitonin",
+    "keywords": "calcitonin",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-s-thyroglobulin",
+    "country": "BD",
+    "name": "S. Thyroglobulin",
+    "keywords": "thyroglobulin",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-bd-x-ray-chest-pa-view",
+    "country": "BD",
+    "name": "X-ray Chest PA View",
+    "keywords": "CXR chest radiograph",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-chest-lateral-view",
+    "country": "BD",
+    "name": "X-ray Chest Lateral View",
+    "keywords": "chest lateral",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-chest-ap-view",
+    "country": "BD",
+    "name": "X-ray Chest AP View",
+    "keywords": "chest AP",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-abdomen-erect",
+    "country": "BD",
+    "name": "X-ray Abdomen (Erect)",
+    "keywords": "plain abdominal radiograph",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-kub",
+    "country": "BD",
+    "name": "X-ray KUB",
+    "keywords": "kidney ureter bladder",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-pns-om-view",
+    "country": "BD",
+    "name": "X-ray PNS (OM View)",
+    "keywords": "paranasal sinus",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-skull",
+    "country": "BD",
+    "name": "X-ray Skull",
+    "keywords": "skull xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-cervical-spine-ap-lateral",
+    "country": "BD",
+    "name": "X-ray Cervical Spine AP/Lateral",
+    "keywords": "C spine xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-thoracic-spine-ap-lateral",
+    "country": "BD",
+    "name": "X-ray Thoracic Spine AP/Lateral",
+    "keywords": "D spine xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-lumbosacral-spine-ap-lateral",
+    "country": "BD",
+    "name": "X-ray Lumbosacral Spine AP/Lateral",
+    "keywords": "LS spine xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-pelvis-ap-view",
+    "country": "BD",
+    "name": "X-ray Pelvis AP View",
+    "keywords": "pelvic xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-shoulder-joint",
+    "country": "BD",
+    "name": "X-ray Shoulder Joint",
+    "keywords": "shoulder xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-elbow-joint",
+    "country": "BD",
+    "name": "X-ray Elbow Joint",
+    "keywords": "elbow xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-wrist-joint",
+    "country": "BD",
+    "name": "X-ray Wrist Joint",
+    "keywords": "wrist xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-hand",
+    "country": "BD",
+    "name": "X-ray Hand",
+    "keywords": "hand xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-hip-joint",
+    "country": "BD",
+    "name": "X-ray Hip Joint",
+    "keywords": "hip xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-knee-joint-ap-lateral",
+    "country": "BD",
+    "name": "X-ray Knee Joint AP/Lateral",
+    "keywords": "knee xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-ankle-joint",
+    "country": "BD",
+    "name": "X-ray Ankle Joint",
+    "keywords": "ankle xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-foot",
+    "country": "BD",
+    "name": "X-ray Foot",
+    "keywords": "foot xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-bone-age",
+    "country": "BD",
+    "name": "X-ray Bone Age",
+    "keywords": "left hand wrist bone age",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-soft-tissue-neck",
+    "country": "BD",
+    "name": "X-ray Soft Tissue Neck",
+    "keywords": "neck xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-x-ray-nasopharynx",
+    "country": "BD",
+    "name": "X-ray Nasopharynx",
+    "keywords": "adenoids lateral nasopharynx",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-opg",
+    "country": "BD",
+    "name": "OPG",
+    "keywords": "orthopantomogram panoramic dental xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-iopa",
+    "country": "BD",
+    "name": "IOPA",
+    "keywords": "intraoral periapical dental xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-barium-swallow",
+    "country": "BD",
+    "name": "Barium Swallow",
+    "keywords": "esophagogram",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-barium-meal",
+    "country": "BD",
+    "name": "Barium Meal",
+    "keywords": "upper GI contrast study",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-ivu",
+    "country": "BD",
+    "name": "IVU",
+    "keywords": "intravenous urography IVP",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-mcu",
+    "country": "BD",
+    "name": "MCU",
+    "keywords": "micturating cystourethrogram VCUG",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-hsg",
+    "country": "BD",
+    "name": "HSG",
+    "keywords": "hysterosalpingogram",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-bd-usg-whole-abdomen",
+    "country": "BD",
+    "name": "USG Whole Abdomen",
+    "keywords": "ultrasonography ultrasound abdomen",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-upper-abdomen",
+    "country": "BD",
+    "name": "USG Upper Abdomen",
+    "keywords": "ultrasound upper abdomen",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-lower-abdomen",
+    "country": "BD",
+    "name": "USG Lower Abdomen",
+    "keywords": "ultrasound lower abdomen",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-kub",
+    "country": "BD",
+    "name": "USG KUB",
+    "keywords": "ultrasound kidney ureter bladder",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-kub-with-pvr",
+    "country": "BD",
+    "name": "USG KUB with PVR",
+    "keywords": "post void residual urine",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-prostate-with-pvr",
+    "country": "BD",
+    "name": "USG Prostate with PVR",
+    "keywords": "prostate post void residual",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-pelvis",
+    "country": "BD",
+    "name": "USG Pelvis",
+    "keywords": "pelvic ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-tvs",
+    "country": "BD",
+    "name": "USG TVS",
+    "keywords": "transvaginal sonography",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-pregnancy",
+    "country": "BD",
+    "name": "USG Pregnancy",
+    "keywords": "obstetric ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-early-pregnancy",
+    "country": "BD",
+    "name": "USG Early Pregnancy",
+    "keywords": "viability dating scan",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-anomaly-scan",
+    "country": "BD",
+    "name": "USG Anomaly Scan",
+    "keywords": "fetal anomaly anatomy scan",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-fetal-growth",
+    "country": "BD",
+    "name": "USG Fetal Growth",
+    "keywords": "growth scan",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-fetal-doppler",
+    "country": "BD",
+    "name": "USG Fetal Doppler",
+    "keywords": "obstetric Doppler",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-bpp",
+    "country": "BD",
+    "name": "USG BPP",
+    "keywords": "biophysical profile",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-thyroid",
+    "country": "BD",
+    "name": "USG Thyroid",
+    "keywords": "thyroid ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-neck",
+    "country": "BD",
+    "name": "USG Neck",
+    "keywords": "neck ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-breast",
+    "country": "BD",
+    "name": "USG Breast",
+    "keywords": "breast sonography",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-scrotum",
+    "country": "BD",
+    "name": "USG Scrotum",
+    "keywords": "testicular ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-hepatobiliary-system",
+    "country": "BD",
+    "name": "USG Hepatobiliary System",
+    "keywords": "HBS ultrasound gallbladder liver",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-soft-tissue",
+    "country": "BD",
+    "name": "USG Soft Tissue",
+    "keywords": "soft tissue sonography",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-usg-joint",
+    "country": "BD",
+    "name": "USG Joint",
+    "keywords": "musculoskeletal ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-color-doppler-lower-limb-arterial",
+    "country": "BD",
+    "name": "Color Doppler Lower Limb Arterial",
+    "keywords": "arterial duplex",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-color-doppler-lower-limb-venous",
+    "country": "BD",
+    "name": "Color Doppler Lower Limb Venous",
+    "keywords": "venous duplex DVT",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-color-doppler-upper-limb",
+    "country": "BD",
+    "name": "Color Doppler Upper Limb",
+    "keywords": "upper limb duplex",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-carotid-duplex-study",
+    "country": "BD",
+    "name": "Carotid Duplex Study",
+    "keywords": "carotid Doppler",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-renal-artery-doppler",
+    "country": "BD",
+    "name": "Renal Artery Doppler",
+    "keywords": "renal vascular ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-bd-ct-scan-brain-plain",
+    "country": "BD",
+    "name": "CT Scan Brain (Plain)",
+    "keywords": "CT head non contrast",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-scan-brain-with-contrast",
+    "country": "BD",
+    "name": "CT Scan Brain with Contrast",
+    "keywords": "contrast CT head",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-scan-pns",
+    "country": "BD",
+    "name": "CT Scan PNS",
+    "keywords": "CT paranasal sinuses",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-scan-chest",
+    "country": "BD",
+    "name": "CT Scan Chest",
+    "keywords": "CT thorax",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-hrct-chest",
+    "country": "BD",
+    "name": "HRCT Chest",
+    "keywords": "high resolution CT chest lung",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-scan-abdomen-and-pelvis",
+    "country": "BD",
+    "name": "CT Scan Abdomen and Pelvis",
+    "keywords": "CT abdomen pelvis",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-kub",
+    "country": "BD",
+    "name": "CT KUB",
+    "keywords": "CT stone protocol",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-urogram",
+    "country": "BD",
+    "name": "CT Urogram",
+    "keywords": "CT urography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-pulmonary-angiogram-ctpa",
+    "country": "BD",
+    "name": "CT Pulmonary Angiogram (CTPA)",
+    "keywords": "pulmonary CT angiography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-coronary-angiography",
+    "country": "BD",
+    "name": "CT Coronary Angiography",
+    "keywords": "CCTA coronary CT",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-angiogram",
+    "country": "BD",
+    "name": "CT Angiogram",
+    "keywords": "CTA",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-scan-cervical-spine",
+    "country": "BD",
+    "name": "CT Scan Cervical Spine",
+    "keywords": "CT C spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-ct-scan-lumbosacral-spine",
+    "country": "BD",
+    "name": "CT Scan Lumbosacral Spine",
+    "keywords": "CT LS spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-brain",
+    "country": "BD",
+    "name": "MRI Brain",
+    "keywords": "magnetic resonance brain",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-brain-with-contrast",
+    "country": "BD",
+    "name": "MRI Brain with Contrast",
+    "keywords": "contrast MRI brain",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-pituitary",
+    "country": "BD",
+    "name": "MRI Pituitary",
+    "keywords": "pituitary MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-cervical-spine",
+    "country": "BD",
+    "name": "MRI Cervical Spine",
+    "keywords": "MRI C spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-thoracic-spine",
+    "country": "BD",
+    "name": "MRI Thoracic Spine",
+    "keywords": "MRI dorsal spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-lumbosacral-spine",
+    "country": "BD",
+    "name": "MRI Lumbosacral Spine",
+    "keywords": "MRI LS spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-whole-spine",
+    "country": "BD",
+    "name": "MRI Whole Spine",
+    "keywords": "spine MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-knee-joint",
+    "country": "BD",
+    "name": "MRI Knee Joint",
+    "keywords": "knee MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-shoulder-joint",
+    "country": "BD",
+    "name": "MRI Shoulder Joint",
+    "keywords": "shoulder MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-pelvis",
+    "country": "BD",
+    "name": "MRI Pelvis",
+    "keywords": "pelvic MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mri-abdomen",
+    "country": "BD",
+    "name": "MRI Abdomen",
+    "keywords": "abdominal MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mrcp",
+    "country": "BD",
+    "name": "MRCP",
+    "keywords": "magnetic resonance cholangiopancreatography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mra",
+    "country": "BD",
+    "name": "MRA",
+    "keywords": "magnetic resonance angiography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mrv",
+    "country": "BD",
+    "name": "MRV",
+    "keywords": "magnetic resonance venography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-bd-mammography-bilateral",
+    "country": "BD",
+    "name": "Mammography (Bilateral)",
+    "keywords": "breast mammogram",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-bd-dexa-scan-bmd",
+    "country": "BD",
+    "name": "DEXA Scan (BMD)",
+    "keywords": "bone mineral density densitometry",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-bd-bone-scan",
+    "country": "BD",
+    "name": "Bone Scan",
+    "keywords": "bone scintigraphy",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-bd-thyroid-scan",
+    "country": "BD",
+    "name": "Thyroid Scan",
+    "keywords": "thyroid scintigraphy",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-bd-renogram-dtpa",
+    "country": "BD",
+    "name": "Renogram (DTPA)",
+    "keywords": "renal nuclear scan",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-bd-dmsa-renal-scan",
+    "country": "BD",
+    "name": "DMSA Renal Scan",
+    "keywords": "renal cortical scan",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-bd-myocardial-perfusion-scan",
+    "country": "BD",
+    "name": "Myocardial Perfusion Scan",
+    "keywords": "MPI cardiac perfusion",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-bd-pet-ct",
+    "country": "BD",
+    "name": "PET-CT",
+    "keywords": "positron emission tomography CT",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-bd-ecg-12-lead",
+    "country": "BD",
+    "name": "ECG (12 Lead)",
+    "keywords": "electrocardiogram EKG",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-echocardiography-2d",
+    "country": "BD",
+    "name": "Echocardiography (2D)",
+    "keywords": "echo heart ultrasound",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-color-doppler-echocardiography",
+    "country": "BD",
+    "name": "Color Doppler Echocardiography",
+    "keywords": "echo Doppler",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-ett",
+    "country": "BD",
+    "name": "ETT",
+    "keywords": "exercise tolerance test treadmill stress test",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-holter-monitoring-24-hour",
+    "country": "BD",
+    "name": "Holter Monitoring (24-hour)",
+    "keywords": "ambulatory ECG",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-ambulatory-bp-monitoring-abpm",
+    "country": "BD",
+    "name": "Ambulatory BP Monitoring (ABPM)",
+    "keywords": "24 hour blood pressure",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-stress-echocardiography",
+    "country": "BD",
+    "name": "Stress Echocardiography",
+    "keywords": "stress echo",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-spirometry",
+    "country": "BD",
+    "name": "Spirometry",
+    "keywords": "pulmonary function",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-pft",
+    "country": "BD",
+    "name": "PFT",
+    "keywords": "pulmonary function test lung function",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-peak-expiratory-flow-rate",
+    "country": "BD",
+    "name": "Peak Expiratory Flow Rate",
+    "keywords": "PEFR",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-dlco",
+    "country": "BD",
+    "name": "DLCO",
+    "keywords": "diffusing capacity lung carbon monoxide",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-polysomnography",
+    "country": "BD",
+    "name": "Polysomnography",
+    "keywords": "sleep study PSG",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-6-minute-walk-test",
+    "country": "BD",
+    "name": "6-Minute Walk Test",
+    "keywords": "6MWT",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-bd-eeg",
+    "country": "BD",
+    "name": "EEG",
+    "keywords": "electroencephalogram",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-bd-ncv",
+    "country": "BD",
+    "name": "NCV",
+    "keywords": "nerve conduction velocity NCS",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-bd-emg",
+    "country": "BD",
+    "name": "EMG",
+    "keywords": "electromyography",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-bd-vep",
+    "country": "BD",
+    "name": "VEP",
+    "keywords": "visual evoked potential",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-bd-bera",
+    "country": "BD",
+    "name": "BERA",
+    "keywords": "brainstem evoked response audiometry ABR",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-bd-pure-tone-audiometry-pta",
+    "country": "BD",
+    "name": "Pure Tone Audiometry (PTA)",
+    "keywords": "hearing test audiogram",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-bd-tympanometry",
+    "country": "BD",
+    "name": "Tympanometry",
+    "keywords": "impedance audiometry",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-bd-oae",
+    "country": "BD",
+    "name": "OAE",
+    "keywords": "otoacoustic emissions",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-bd-visual-field-test",
+    "country": "BD",
+    "name": "Visual Field Test",
+    "keywords": "perimetry",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-bd-oct",
+    "country": "BD",
+    "name": "OCT",
+    "keywords": "optical coherence tomography",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-bd-fundus-photography",
+    "country": "BD",
+    "name": "Fundus Photography",
+    "keywords": "retinal photography",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-bd-tonometry",
+    "country": "BD",
+    "name": "Tonometry",
+    "keywords": "intraocular pressure IOP",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-bd-upper-gi-endoscopy",
+    "country": "BD",
+    "name": "Upper GI Endoscopy",
+    "keywords": "UGIE OGD gastroscopy",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-bd-colonoscopy",
+    "country": "BD",
+    "name": "Colonoscopy",
+    "keywords": "lower GI endoscopy",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-bd-flexible-sigmoidoscopy",
+    "country": "BD",
+    "name": "Flexible Sigmoidoscopy",
+    "keywords": "sigmoidoscopy",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-bd-ercp",
+    "country": "BD",
+    "name": "ERCP",
+    "keywords": "endoscopic retrograde cholangiopancreatography",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-bd-fibroscan",
+    "country": "BD",
+    "name": "FibroScan",
+    "keywords": "transient elastography liver stiffness CAP",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-bd-bronchoscopy",
+    "country": "BD",
+    "name": "Bronchoscopy",
+    "keywords": "bronchial endoscopy",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-bd-uroflowmetry",
+    "country": "BD",
+    "name": "Uroflowmetry",
+    "keywords": "urine flow rate",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-bd-urodynamic-study",
+    "country": "BD",
+    "name": "Urodynamic Study",
+    "keywords": "urodynamics",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-bd-cystoscopy",
+    "country": "BD",
+    "name": "Cystoscopy",
+    "keywords": "urinary bladder endoscopy",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-bd-ctg",
+    "country": "BD",
+    "name": "CTG",
+    "keywords": "cardiotocography fetal monitoring",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-bd-nst",
+    "country": "BD",
+    "name": "NST",
+    "keywords": "non stress test fetal",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-bd-colposcopy",
+    "country": "BD",
+    "name": "Colposcopy",
+    "keywords": "cervical examination",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-bd-karyotyping",
+    "country": "BD",
+    "name": "Karyotyping",
+    "keywords": "chromosome analysis",
+    "category": "Genetics and Molecular"
+  },
+  {
+    "id": "investigation-bd-bcr-abl-pcr",
+    "country": "BD",
+    "name": "BCR-ABL PCR",
+    "keywords": "BCR ABL molecular",
+    "category": "Genetics and Molecular"
+  },
+  {
+    "id": "investigation-bd-jak2-v617f-mutation",
+    "country": "BD",
+    "name": "JAK2 V617F Mutation",
+    "keywords": "JAK2 mutation",
+    "category": "Genetics and Molecular"
+  },
+  {
+    "id": "investigation-bd-flow-cytometry",
+    "country": "BD",
+    "name": "Flow Cytometry",
+    "keywords": "immunophenotyping",
+    "category": "Genetics and Molecular"
+  },
+  {
+    "id": "investigation-bd-thalassemia-mutation-analysis",
+    "country": "BD",
+    "name": "Thalassemia Mutation Analysis",
+    "keywords": "globin gene analysis",
+    "category": "Genetics and Molecular"
+  },
+  {
+    "id": "investigation-intl-cbc",
+    "country": "INTL",
+    "name": "CBC",
+    "keywords": "complete blood count hemogram full blood count FBC রক্তের পরীক্ষা",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-cbc-with-esr",
+    "country": "INTL",
+    "name": "CBC with ESR",
+    "keywords": "complete blood count ESR full blood count",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-hb",
+    "country": "INTL",
+    "name": "Hb%",
+    "keywords": "hemoglobin haemoglobin hb hemoglobin percentage",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-esr",
+    "country": "INTL",
+    "name": "ESR",
+    "keywords": "erythrocyte sedimentation rate",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-total-wbc-count",
+    "country": "INTL",
+    "name": "Total WBC Count",
+    "keywords": "white blood cell leukocyte count",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-differential-wbc-count",
+    "country": "INTL",
+    "name": "Differential WBC Count",
+    "keywords": "DLC differential leucocyte count",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-platelet-count",
+    "country": "INTL",
+    "name": "Platelet Count",
+    "keywords": "PLT thrombocyte",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-rbc-count",
+    "country": "INTL",
+    "name": "RBC Count",
+    "keywords": "red blood cell erythrocyte count",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-hematocrit-pcv",
+    "country": "INTL",
+    "name": "Hematocrit (PCV)",
+    "keywords": "packed cell volume HCT",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-reticulocyte-count",
+    "country": "INTL",
+    "name": "Reticulocyte Count",
+    "keywords": "retic",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-pbf-peripheral-blood-film",
+    "country": "INTL",
+    "name": "PBF (Peripheral Blood Film)",
+    "keywords": "blood smear peripheral blood picture PBP",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-blood-group-and-rh-typing",
+    "country": "INTL",
+    "name": "Blood Group and Rh Typing",
+    "keywords": "ABO rhesus group রক্তের গ্রুপ",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-direct-coombs-test-dat",
+    "country": "INTL",
+    "name": "Direct Coombs Test (DAT)",
+    "keywords": "direct antiglobulin test",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-indirect-coombs-test-iat",
+    "country": "INTL",
+    "name": "Indirect Coombs Test (IAT)",
+    "keywords": "indirect antiglobulin test",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-hemoglobin-electrophoresis",
+    "country": "INTL",
+    "name": "Hemoglobin Electrophoresis",
+    "keywords": "Hb electrophoresis thalassemia HPLC",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-hb-variant-analysis-hplc",
+    "country": "INTL",
+    "name": "Hb Variant Analysis (HPLC)",
+    "keywords": "hemoglobinopathy haemoglobin HPLC",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-sickling-test",
+    "country": "INTL",
+    "name": "Sickling Test",
+    "keywords": "sickle cell",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-g6pd-assay",
+    "country": "INTL",
+    "name": "G6PD Assay",
+    "keywords": "glucose 6 phosphate dehydrogenase",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-bone-marrow-aspiration",
+    "country": "INTL",
+    "name": "Bone Marrow Aspiration",
+    "keywords": "BMA",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-bone-marrow-trephine-biopsy",
+    "country": "INTL",
+    "name": "Bone Marrow Trephine Biopsy",
+    "keywords": "BM biopsy",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-iron-profile",
+    "country": "INTL",
+    "name": "Iron Profile",
+    "keywords": "serum iron ferritin TIBC transferrin saturation",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-s-ferritin",
+    "country": "INTL",
+    "name": "S. Ferritin",
+    "keywords": "ferritin",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-s-iron",
+    "country": "INTL",
+    "name": "S. Iron",
+    "keywords": "serum iron",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-tibc",
+    "country": "INTL",
+    "name": "TIBC",
+    "keywords": "total iron binding capacity",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-transferrin-saturation",
+    "country": "INTL",
+    "name": "Transferrin Saturation",
+    "keywords": "TSAT",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-blood-cross-matching",
+    "country": "INTL",
+    "name": "Blood Cross Matching",
+    "keywords": "crossmatch compatibility",
+    "category": "Hematology"
+  },
+  {
+    "id": "investigation-intl-pt-with-inr",
+    "country": "INTL",
+    "name": "PT with INR",
+    "keywords": "prothrombin time international normalized ratio",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-aptt",
+    "country": "INTL",
+    "name": "APTT",
+    "keywords": "activated partial thromboplastin time",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-d-dimer",
+    "country": "INTL",
+    "name": "D-dimer",
+    "keywords": "d dimer fibrin degradation",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-fibrinogen",
+    "country": "INTL",
+    "name": "Fibrinogen",
+    "keywords": "factor I",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-thrombin-time",
+    "country": "INTL",
+    "name": "Thrombin Time",
+    "keywords": "TT",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-bleeding-time",
+    "country": "INTL",
+    "name": "Bleeding Time",
+    "keywords": "BT",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-clotting-time",
+    "country": "INTL",
+    "name": "Clotting Time",
+    "keywords": "CT",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-factor-viii-assay",
+    "country": "INTL",
+    "name": "Factor VIII Assay",
+    "keywords": "factor 8",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-factor-ix-assay",
+    "country": "INTL",
+    "name": "Factor IX Assay",
+    "keywords": "factor 9",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-protein-c-activity",
+    "country": "INTL",
+    "name": "Protein C Activity",
+    "keywords": "protein c",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-protein-s-activity",
+    "country": "INTL",
+    "name": "Protein S Activity",
+    "keywords": "protein s",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-antithrombin-iii",
+    "country": "INTL",
+    "name": "Antithrombin III",
+    "keywords": "AT III",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-lupus-anticoagulant",
+    "country": "INTL",
+    "name": "Lupus Anticoagulant",
+    "keywords": "LA",
+    "category": "Coagulation"
+  },
+  {
+    "id": "investigation-intl-fbs",
+    "country": "INTL",
+    "name": "FBS",
+    "keywords": "fasting blood sugar fasting blood glucose FPG fasting plasma glucose",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-rbs",
+    "country": "INTL",
+    "name": "RBS",
+    "keywords": "random blood sugar random blood glucose RPG",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-2-hours-abf",
+    "country": "INTL",
+    "name": "2 Hours ABF",
+    "keywords": "2 hour after breakfast post breakfast glucose",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-2-hours-ppbs",
+    "country": "INTL",
+    "name": "2 Hours PPBS",
+    "keywords": "postprandial blood sugar post meal glucose 2HPP",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-ogtt",
+    "country": "INTL",
+    "name": "OGTT",
+    "keywords": "oral glucose tolerance test GTT",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-hba1c",
+    "country": "INTL",
+    "name": "HbA1c",
+    "keywords": "glycosylated glycated hemoglobin A1C",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-fructosamine",
+    "country": "INTL",
+    "name": "S. Fructosamine",
+    "keywords": "fructosamine",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-lipid-profile",
+    "country": "INTL",
+    "name": "Lipid Profile",
+    "keywords": "cholesterol triglyceride HDL LDL fasting lipid",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-total-cholesterol",
+    "country": "INTL",
+    "name": "S. Total Cholesterol",
+    "keywords": "total cholesterol",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-triglycerides",
+    "country": "INTL",
+    "name": "S. Triglycerides",
+    "keywords": "TG triglyceride",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-hdl-cholesterol",
+    "country": "INTL",
+    "name": "S. HDL Cholesterol",
+    "keywords": "HDL C",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-ldl-cholesterol",
+    "country": "INTL",
+    "name": "S. LDL Cholesterol",
+    "keywords": "LDL C",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-vldl-cholesterol",
+    "country": "INTL",
+    "name": "S. VLDL Cholesterol",
+    "keywords": "VLDL C",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-lft-liver-function-test",
+    "country": "INTL",
+    "name": "LFT (Liver Function Test)",
+    "keywords": "liver profile hepatic function",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-bilirubin-total",
+    "country": "INTL",
+    "name": "S. Bilirubin (Total)",
+    "keywords": "total bilirubin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-bilirubin-direct",
+    "country": "INTL",
+    "name": "S. Bilirubin (Direct)",
+    "keywords": "conjugated bilirubin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-bilirubin-indirect",
+    "country": "INTL",
+    "name": "S. Bilirubin (Indirect)",
+    "keywords": "unconjugated bilirubin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-sgpt-alt",
+    "country": "INTL",
+    "name": "SGPT (ALT)",
+    "keywords": "alanine aminotransferase liver enzyme",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-sgot-ast",
+    "country": "INTL",
+    "name": "SGOT (AST)",
+    "keywords": "aspartate aminotransferase liver enzyme",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-alkaline-phosphatase-alp",
+    "country": "INTL",
+    "name": "S. Alkaline Phosphatase (ALP)",
+    "keywords": "alkaline phosphatase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-ggt",
+    "country": "INTL",
+    "name": "S. GGT",
+    "keywords": "gamma glutamyl transferase gamma gt",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-albumin",
+    "country": "INTL",
+    "name": "S. Albumin",
+    "keywords": "albumin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-total-protein",
+    "country": "INTL",
+    "name": "S. Total Protein",
+    "keywords": "TP total protein albumin globulin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-globulin",
+    "country": "INTL",
+    "name": "S. Globulin",
+    "keywords": "globulin",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-a-g-ratio",
+    "country": "INTL",
+    "name": "A/G Ratio",
+    "keywords": "albumin globulin ratio",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-kft-kidney-function-test",
+    "country": "INTL",
+    "name": "KFT (Kidney Function Test)",
+    "keywords": "RFT renal function test renal profile",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-creatinine",
+    "country": "INTL",
+    "name": "S. Creatinine",
+    "keywords": "creatinine renal kidney",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-blood-urea",
+    "country": "INTL",
+    "name": "Blood Urea",
+    "keywords": "urea",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-bun",
+    "country": "INTL",
+    "name": "BUN",
+    "keywords": "blood urea nitrogen",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-egfr",
+    "country": "INTL",
+    "name": "eGFR",
+    "keywords": "estimated glomerular filtration rate",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-creatinine-clearance",
+    "country": "INTL",
+    "name": "Creatinine Clearance",
+    "keywords": "CrCl 24 hour urine",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-uric-acid",
+    "country": "INTL",
+    "name": "S. Uric Acid",
+    "keywords": "uric acid urate",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-electrolytes",
+    "country": "INTL",
+    "name": "S. Electrolytes",
+    "keywords": "sodium potassium chloride bicarbonate",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-sodium-na",
+    "country": "INTL",
+    "name": "S. Sodium (Na)",
+    "keywords": "sodium",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-potassium-k",
+    "country": "INTL",
+    "name": "S. Potassium (K)",
+    "keywords": "potassium",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-chloride-cl",
+    "country": "INTL",
+    "name": "S. Chloride (Cl)",
+    "keywords": "chloride",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-bicarbonate",
+    "country": "INTL",
+    "name": "S. Bicarbonate",
+    "keywords": "HCO3",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-calcium",
+    "country": "INTL",
+    "name": "S. Calcium",
+    "keywords": "serum calcium total",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-ionized-calcium",
+    "country": "INTL",
+    "name": "S. Ionized Calcium",
+    "keywords": "free calcium",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-phosphate",
+    "country": "INTL",
+    "name": "S. Phosphate",
+    "keywords": "phosphorus phosphate",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-magnesium",
+    "country": "INTL",
+    "name": "S. Magnesium",
+    "keywords": "magnesium Mg",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-amylase",
+    "country": "INTL",
+    "name": "S. Amylase",
+    "keywords": "amylase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-lipase",
+    "country": "INTL",
+    "name": "S. Lipase",
+    "keywords": "lipase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-ldh",
+    "country": "INTL",
+    "name": "S. LDH",
+    "keywords": "lactate dehydrogenase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-lactate",
+    "country": "INTL",
+    "name": "S. Lactate",
+    "keywords": "lactic acid",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-cpk-ck",
+    "country": "INTL",
+    "name": "S. CPK (CK)",
+    "keywords": "creatine phosphokinase creatine kinase",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-ck-mb",
+    "country": "INTL",
+    "name": "CK-MB",
+    "keywords": "creatine kinase MB",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-troponin-i",
+    "country": "INTL",
+    "name": "Troponin I",
+    "keywords": "cardiac troponin I cTnI",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-troponin-t",
+    "country": "INTL",
+    "name": "Troponin T",
+    "keywords": "cardiac troponin T cTnT",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-nt-probnp",
+    "country": "INTL",
+    "name": "NT-proBNP",
+    "keywords": "N terminal pro b type natriuretic peptide",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-bnp",
+    "country": "INTL",
+    "name": "BNP",
+    "keywords": "brain natriuretic peptide",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-abg-arterial-blood-gas",
+    "country": "INTL",
+    "name": "ABG (Arterial Blood Gas)",
+    "keywords": "arterial blood gas",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-vbg-venous-blood-gas",
+    "country": "INTL",
+    "name": "VBG (Venous Blood Gas)",
+    "keywords": "venous blood gas",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-osmolality",
+    "country": "INTL",
+    "name": "S. Osmolality",
+    "keywords": "serum osmolarity",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-urine-osmolality",
+    "country": "INTL",
+    "name": "Urine Osmolality",
+    "keywords": "urine osmolarity",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-ammonia",
+    "country": "INTL",
+    "name": "S. Ammonia",
+    "keywords": "ammonia",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-ceruloplasmin",
+    "country": "INTL",
+    "name": "S. Ceruloplasmin",
+    "keywords": "ceruloplasmin copper",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-copper",
+    "country": "INTL",
+    "name": "S. Copper",
+    "keywords": "copper",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-zinc",
+    "country": "INTL",
+    "name": "S. Zinc",
+    "keywords": "zinc",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-blood-lead-level",
+    "country": "INTL",
+    "name": "Blood Lead Level",
+    "keywords": "lead toxicity Pb",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-homocysteine",
+    "country": "INTL",
+    "name": "S. Homocysteine",
+    "keywords": "homocysteine",
+    "category": "Biochemistry"
+  },
+  {
+    "id": "investigation-intl-s-tsh",
+    "country": "INTL",
+    "name": "S. TSH",
+    "keywords": "thyroid stimulating hormone tsh",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-ft4",
+    "country": "INTL",
+    "name": "S. FT4",
+    "keywords": "free T4 free thyroxine",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-ft3",
+    "country": "INTL",
+    "name": "S. FT3",
+    "keywords": "free T3 free triiodothyronine",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-t4",
+    "country": "INTL",
+    "name": "S. T4",
+    "keywords": "total thyroxine",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-t3",
+    "country": "INTL",
+    "name": "S. T3",
+    "keywords": "total triiodothyronine",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-thyroid-function-test-tft",
+    "country": "INTL",
+    "name": "Thyroid Function Test (TFT)",
+    "keywords": "thyroid profile TSH FT4 FT3",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-anti-tpo-antibody",
+    "country": "INTL",
+    "name": "Anti-TPO Antibody",
+    "keywords": "thyroid peroxidase antibody",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-anti-thyroglobulin-antibody",
+    "country": "INTL",
+    "name": "Anti-Thyroglobulin Antibody",
+    "keywords": "anti TG",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-tsh-receptor-antibody-trab",
+    "country": "INTL",
+    "name": "TSH Receptor Antibody (TRAb)",
+    "keywords": "thyrotropin receptor antibody",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-pth",
+    "country": "INTL",
+    "name": "S. PTH",
+    "keywords": "parathyroid hormone intact PTH",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-cortisol-morning",
+    "country": "INTL",
+    "name": "S. Cortisol (Morning)",
+    "keywords": "cortisol AM",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-cortisol-evening",
+    "country": "INTL",
+    "name": "S. Cortisol (Evening)",
+    "keywords": "cortisol PM",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-plasma-acth",
+    "country": "INTL",
+    "name": "Plasma ACTH",
+    "keywords": "adrenocorticotropic hormone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-insulin-fasting",
+    "country": "INTL",
+    "name": "S. Insulin (Fasting)",
+    "keywords": "fasting insulin",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-c-peptide",
+    "country": "INTL",
+    "name": "S. C-Peptide",
+    "keywords": "c peptide",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-prolactin",
+    "country": "INTL",
+    "name": "S. Prolactin",
+    "keywords": "PRL",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-fsh",
+    "country": "INTL",
+    "name": "S. FSH",
+    "keywords": "follicle stimulating hormone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-lh",
+    "country": "INTL",
+    "name": "S. LH",
+    "keywords": "luteinizing hormone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-testosterone-total",
+    "country": "INTL",
+    "name": "S. Testosterone (Total)",
+    "keywords": "total testosterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-free-testosterone",
+    "country": "INTL",
+    "name": "S. Free Testosterone",
+    "keywords": "free testosterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-estradiol-e2",
+    "country": "INTL",
+    "name": "S. Estradiol (E2)",
+    "keywords": "estrogen oestradiol",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-progesterone",
+    "country": "INTL",
+    "name": "S. Progesterone",
+    "keywords": "progesterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-dhea-s",
+    "country": "INTL",
+    "name": "S. DHEA-S",
+    "keywords": "dehydroepiandrosterone sulfate",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-shbg",
+    "country": "INTL",
+    "name": "S. SHBG",
+    "keywords": "sex hormone binding globulin",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-amh",
+    "country": "INTL",
+    "name": "S. AMH",
+    "keywords": "anti mullerian hormone ovarian reserve",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-beta-hcg",
+    "country": "INTL",
+    "name": "S. Beta-hCG",
+    "keywords": "beta human chorionic gonadotropin pregnancy bhcg",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-growth-hormone",
+    "country": "INTL",
+    "name": "S. Growth Hormone",
+    "keywords": "GH",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-igf-1",
+    "country": "INTL",
+    "name": "S. IGF-1",
+    "keywords": "insulin like growth factor 1",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-aldosterone",
+    "country": "INTL",
+    "name": "S. Aldosterone",
+    "keywords": "aldosterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-plasma-renin-activity",
+    "country": "INTL",
+    "name": "Plasma Renin Activity",
+    "keywords": "renin",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-17-oh-progesterone",
+    "country": "INTL",
+    "name": "S. 17-OH Progesterone",
+    "keywords": "17 hydroxyprogesterone",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-25-oh-vitamin-d",
+    "country": "INTL",
+    "name": "25-OH Vitamin D",
+    "keywords": "vitamin D 25 hydroxy vitamin d3",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-vitamin-b12",
+    "country": "INTL",
+    "name": "S. Vitamin B12",
+    "keywords": "cobalamin B12",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-folate",
+    "country": "INTL",
+    "name": "S. Folate",
+    "keywords": "folic acid vitamin B9",
+    "category": "Endocrinology"
+  },
+  {
+    "id": "investigation-intl-s-vitamin-a",
+    "country": "INTL",
+    "name": "S. Vitamin A",
+    "keywords": "retinol",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-intl-s-vitamin-e",
+    "country": "INTL",
+    "name": "S. Vitamin E",
+    "keywords": "tocopherol",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-intl-s-vitamin-b1",
+    "country": "INTL",
+    "name": "S. Vitamin B1",
+    "keywords": "thiamine",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-intl-s-vitamin-b6",
+    "country": "INTL",
+    "name": "S. Vitamin B6",
+    "keywords": "pyridoxine",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-intl-methylmalonic-acid",
+    "country": "INTL",
+    "name": "Methylmalonic Acid",
+    "keywords": "MMA",
+    "category": "Vitamins and Trace Elements"
+  },
+  {
+    "id": "investigation-intl-crp",
+    "country": "INTL",
+    "name": "CRP",
+    "keywords": "C reactive protein",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-hs-crp",
+    "country": "INTL",
+    "name": "hs-CRP",
+    "keywords": "high sensitivity c reactive protein",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-ra-factor",
+    "country": "INTL",
+    "name": "RA Factor",
+    "keywords": "rheumatoid factor RF",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-anti-ccp-antibody",
+    "country": "INTL",
+    "name": "Anti-CCP Antibody",
+    "keywords": "cyclic citrullinated peptide",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-ana",
+    "country": "INTL",
+    "name": "ANA",
+    "keywords": "antinuclear antibody",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-anti-dsdna",
+    "country": "INTL",
+    "name": "Anti-dsDNA",
+    "keywords": "double stranded DNA antibody",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-ana-profile-ena",
+    "country": "INTL",
+    "name": "ANA Profile (ENA)",
+    "keywords": "extractable nuclear antigen",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-anca-profile",
+    "country": "INTL",
+    "name": "ANCA Profile",
+    "keywords": "c ANCA p ANCA MPO PR3",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-complement-c3",
+    "country": "INTL",
+    "name": "Complement C3",
+    "keywords": "C3",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-complement-c4",
+    "country": "INTL",
+    "name": "Complement C4",
+    "keywords": "C4",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-s-ige-total",
+    "country": "INTL",
+    "name": "S. IgE (Total)",
+    "keywords": "total immunoglobulin E allergy",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-specific-ige",
+    "country": "INTL",
+    "name": "Specific IgE",
+    "keywords": "allergen specific immunoglobulin E",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-s-igg",
+    "country": "INTL",
+    "name": "S. IgG",
+    "keywords": "immunoglobulin G",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-s-igm",
+    "country": "INTL",
+    "name": "S. IgM",
+    "keywords": "immunoglobulin M",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-s-iga",
+    "country": "INTL",
+    "name": "S. IgA",
+    "keywords": "immunoglobulin A",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-anti-ttg-iga",
+    "country": "INTL",
+    "name": "Anti-tTG IgA",
+    "keywords": "tissue transglutaminase celiac",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-anti-ttg-igg",
+    "country": "INTL",
+    "name": "Anti-tTG IgG",
+    "keywords": "tissue transglutaminase",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-aso-titre",
+    "country": "INTL",
+    "name": "ASO Titre",
+    "keywords": "antistreptolysin O",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-procalcitonin",
+    "country": "INTL",
+    "name": "Procalcitonin",
+    "keywords": "PCT",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-serum-protein-electrophoresis-spep",
+    "country": "INTL",
+    "name": "Serum Protein Electrophoresis (SPEP)",
+    "keywords": "protein electrophoresis",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-immunofixation-electrophoresis",
+    "country": "INTL",
+    "name": "Immunofixation Electrophoresis",
+    "keywords": "IFE",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-serum-free-light-chains",
+    "country": "INTL",
+    "name": "Serum Free Light Chains",
+    "keywords": "kappa lambda FLC",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-anti-gbm-antibody",
+    "country": "INTL",
+    "name": "Anti-GBM Antibody",
+    "keywords": "glomerular basement membrane",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-anticardiolipin-antibody",
+    "country": "INTL",
+    "name": "Anticardiolipin Antibody",
+    "keywords": "ACL",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-beta-2-glycoprotein-i-antibody",
+    "country": "INTL",
+    "name": "Beta-2 Glycoprotein I Antibody",
+    "keywords": "antiphospholipid",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-hla-b27",
+    "country": "INTL",
+    "name": "HLA-B27",
+    "keywords": "HLA B27",
+    "category": "Immunology"
+  },
+  {
+    "id": "investigation-intl-hbsag",
+    "country": "INTL",
+    "name": "HBsAg",
+    "keywords": "hepatitis B surface antigen",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-anti-hbs",
+    "country": "INTL",
+    "name": "Anti-HBs",
+    "keywords": "hepatitis B surface antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-hbeag",
+    "country": "INTL",
+    "name": "HBeAg",
+    "keywords": "hepatitis B e antigen",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-anti-hbe",
+    "country": "INTL",
+    "name": "Anti-HBe",
+    "keywords": "hepatitis B e antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-anti-hbc-total",
+    "country": "INTL",
+    "name": "Anti-HBc (Total)",
+    "keywords": "hepatitis B core antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-anti-hbc-igm",
+    "country": "INTL",
+    "name": "Anti-HBc IgM",
+    "keywords": "hepatitis B core IgM",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-hbv-dna-pcr",
+    "country": "INTL",
+    "name": "HBV DNA (PCR)",
+    "keywords": "hepatitis B viral load",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-anti-hcv",
+    "country": "INTL",
+    "name": "Anti-HCV",
+    "keywords": "hepatitis C antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-hcv-rna-pcr",
+    "country": "INTL",
+    "name": "HCV RNA (PCR)",
+    "keywords": "hepatitis C viral load",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-anti-hav-igm",
+    "country": "INTL",
+    "name": "Anti-HAV IgM",
+    "keywords": "hepatitis A antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-anti-hev-igm",
+    "country": "INTL",
+    "name": "Anti-HEV IgM",
+    "keywords": "hepatitis E antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-hiv-1-2-ag-ab",
+    "country": "INTL",
+    "name": "HIV 1 & 2 Ag/Ab",
+    "keywords": "HIV screening",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-hiv-rna-pcr",
+    "country": "INTL",
+    "name": "HIV RNA (PCR)",
+    "keywords": "HIV viral load",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-cd4-count",
+    "country": "INTL",
+    "name": "CD4 Count",
+    "keywords": "CD4 T lymphocyte",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-dengue-ns1-antigen",
+    "country": "INTL",
+    "name": "Dengue NS1 Antigen",
+    "keywords": "dengue NS1 ডেঙ্গু",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-dengue-igm",
+    "country": "INTL",
+    "name": "Dengue IgM",
+    "keywords": "dengue antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-dengue-igg",
+    "country": "INTL",
+    "name": "Dengue IgG",
+    "keywords": "dengue antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-dengue-rt-pcr",
+    "country": "INTL",
+    "name": "Dengue RT-PCR",
+    "keywords": "dengue PCR",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-chikungunya-igm",
+    "country": "INTL",
+    "name": "Chikungunya IgM",
+    "keywords": "chikungunya antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-malaria-parasite-mp",
+    "country": "INTL",
+    "name": "Malaria Parasite (MP)",
+    "keywords": "malaria blood film thick thin smear",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-malaria-antigen-ict",
+    "country": "INTL",
+    "name": "Malaria Antigen (ICT)",
+    "keywords": "malaria rapid diagnostic test RDT",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-filaria-antigen-ict",
+    "country": "INTL",
+    "name": "Filaria Antigen (ICT)",
+    "keywords": "filariasis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-kala-azar-rk39",
+    "country": "INTL",
+    "name": "Kala-azar rK39",
+    "keywords": "visceral leishmaniasis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-widal-test",
+    "country": "INTL",
+    "name": "Widal Test",
+    "keywords": "Salmonella typhi agglutination",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-typhoid-igm",
+    "country": "INTL",
+    "name": "Typhoid IgM",
+    "keywords": "typhoid antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-vdrl",
+    "country": "INTL",
+    "name": "VDRL",
+    "keywords": "syphilis screening",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-rpr",
+    "country": "INTL",
+    "name": "RPR",
+    "keywords": "rapid plasma reagin syphilis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-tpha",
+    "country": "INTL",
+    "name": "TPHA",
+    "keywords": "treponema pallidum hemagglutination",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-tppa",
+    "country": "INTL",
+    "name": "TPPA",
+    "keywords": "treponema pallidum particle agglutination",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-mantoux-test-mt",
+    "country": "INTL",
+    "name": "Mantoux Test (MT)",
+    "keywords": "tuberculin skin test PPD",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-quantiferon-tb-gold",
+    "country": "INTL",
+    "name": "QuantiFERON-TB Gold",
+    "keywords": "IGRA interferon gamma release assay",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-genexpert-mtb-rif",
+    "country": "INTL",
+    "name": "GeneXpert MTB/RIF",
+    "keywords": "Xpert tuberculosis rifampicin",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-sputum-for-afb",
+    "country": "INTL",
+    "name": "Sputum for AFB",
+    "keywords": "acid fast bacilli TB smear",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-tb-culture",
+    "country": "INTL",
+    "name": "TB Culture",
+    "keywords": "mycobacterial culture",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-h-pylori-stool-antigen",
+    "country": "INTL",
+    "name": "H. pylori Stool Antigen",
+    "keywords": "helicobacter pylori stool antigen",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-h-pylori-urea-breath-test",
+    "country": "INTL",
+    "name": "H. pylori Urea Breath Test",
+    "keywords": "helicobacter pylori UBT",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-anti-h-pylori-igg",
+    "country": "INTL",
+    "name": "Anti-H. pylori IgG",
+    "keywords": "helicobacter pylori antibody",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-sars-cov-2-rt-pcr",
+    "country": "INTL",
+    "name": "SARS-CoV-2 RT-PCR",
+    "keywords": "COVID coronavirus PCR",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-sars-cov-2-antigen",
+    "country": "INTL",
+    "name": "SARS-CoV-2 Antigen",
+    "keywords": "COVID rapid antigen",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-influenza-a-b-pcr",
+    "country": "INTL",
+    "name": "Influenza A/B PCR",
+    "keywords": "flu PCR",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-rsv-antigen",
+    "country": "INTL",
+    "name": "RSV Antigen",
+    "keywords": "respiratory syncytial virus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-leptospira-igm",
+    "country": "INTL",
+    "name": "Leptospira IgM",
+    "keywords": "leptospirosis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-brucella-antibody",
+    "country": "INTL",
+    "name": "Brucella Antibody",
+    "keywords": "brucellosis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-toxoplasma-igg",
+    "country": "INTL",
+    "name": "Toxoplasma IgG",
+    "keywords": "toxoplasmosis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-toxoplasma-igm",
+    "country": "INTL",
+    "name": "Toxoplasma IgM",
+    "keywords": "toxoplasmosis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-rubella-igg",
+    "country": "INTL",
+    "name": "Rubella IgG",
+    "keywords": "rubella immunity",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-rubella-igm",
+    "country": "INTL",
+    "name": "Rubella IgM",
+    "keywords": "rubella",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-cmv-igg",
+    "country": "INTL",
+    "name": "CMV IgG",
+    "keywords": "cytomegalovirus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-cmv-igm",
+    "country": "INTL",
+    "name": "CMV IgM",
+    "keywords": "cytomegalovirus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-hsv-igg",
+    "country": "INTL",
+    "name": "HSV IgG",
+    "keywords": "herpes simplex virus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-hsv-pcr",
+    "country": "INTL",
+    "name": "HSV PCR",
+    "keywords": "herpes simplex virus DNA",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-ebv-vca-igm",
+    "country": "INTL",
+    "name": "EBV VCA IgM",
+    "keywords": "Epstein Barr virus",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-rotavirus-antigen",
+    "country": "INTL",
+    "name": "Rotavirus Antigen",
+    "keywords": "rotavirus stool",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-stool-giardia-antigen",
+    "country": "INTL",
+    "name": "Stool Giardia Antigen",
+    "keywords": "giardiasis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-stool-entamoeba-antigen",
+    "country": "INTL",
+    "name": "Stool Entamoeba Antigen",
+    "keywords": "amoebiasis",
+    "category": "Infectious Disease"
+  },
+  {
+    "id": "investigation-intl-blood-c-s",
+    "country": "INTL",
+    "name": "Blood C/S",
+    "keywords": "blood culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-urine-c-s",
+    "country": "INTL",
+    "name": "Urine C/S",
+    "keywords": "urine culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-stool-c-s",
+    "country": "INTL",
+    "name": "Stool C/S",
+    "keywords": "stool culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-sputum-c-s",
+    "country": "INTL",
+    "name": "Sputum C/S",
+    "keywords": "sputum culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-throat-swab-c-s",
+    "country": "INTL",
+    "name": "Throat Swab C/S",
+    "keywords": "throat culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-nasal-swab-c-s",
+    "country": "INTL",
+    "name": "Nasal Swab C/S",
+    "keywords": "nasal culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-pus-c-s",
+    "country": "INTL",
+    "name": "Pus C/S",
+    "keywords": "pus culture and sensitivity",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-wound-swab-c-s",
+    "country": "INTL",
+    "name": "Wound Swab C/S",
+    "keywords": "wound culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-ear-swab-c-s",
+    "country": "INTL",
+    "name": "Ear Swab C/S",
+    "keywords": "ear culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-high-vaginal-swab-c-s",
+    "country": "INTL",
+    "name": "High Vaginal Swab C/S",
+    "keywords": "HVS culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-cervical-swab-c-s",
+    "country": "INTL",
+    "name": "Cervical Swab C/S",
+    "keywords": "endocervical culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-urethral-swab-c-s",
+    "country": "INTL",
+    "name": "Urethral Swab C/S",
+    "keywords": "urethral culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-semen-c-s",
+    "country": "INTL",
+    "name": "Semen C/S",
+    "keywords": "semen culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-csf-c-s",
+    "country": "INTL",
+    "name": "CSF C/S",
+    "keywords": "cerebrospinal fluid culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-body-fluid-c-s",
+    "country": "INTL",
+    "name": "Body Fluid C/S",
+    "keywords": "fluid culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-gram-stain",
+    "country": "INTL",
+    "name": "Gram Stain",
+    "keywords": "gram staining microscopy",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-koh-preparation",
+    "country": "INTL",
+    "name": "KOH Preparation",
+    "keywords": "skin scraping fungal microscopy potassium hydroxide",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-fungal-culture",
+    "country": "INTL",
+    "name": "Fungal Culture",
+    "keywords": "fungus dermatophyte culture",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-chlamydia-trachomatis-naat",
+    "country": "INTL",
+    "name": "Chlamydia trachomatis NAAT",
+    "keywords": "chlamydia PCR",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-neisseria-gonorrhoeae-naat",
+    "country": "INTL",
+    "name": "Neisseria gonorrhoeae NAAT",
+    "keywords": "gonorrhea PCR",
+    "category": "Microbiology"
+  },
+  {
+    "id": "investigation-intl-urine-r-m-e",
+    "country": "INTL",
+    "name": "Urine R/M/E",
+    "keywords": "urine routine microscopic examination urinalysis urine RE RME প্রস্রাব",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-urine-albumin",
+    "country": "INTL",
+    "name": "Urine Albumin",
+    "keywords": "urine protein dipstick",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-urine-acr",
+    "country": "INTL",
+    "name": "Urine ACR",
+    "keywords": "albumin creatinine ratio microalbuminuria UACR",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-urine-pcr-protein-creatinine-ratio",
+    "country": "INTL",
+    "name": "Urine PCR (Protein/Creatinine Ratio)",
+    "keywords": "UPCR urine protein creatinine ratio",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-24-hour-urinary-protein",
+    "country": "INTL",
+    "name": "24-hour Urinary Protein",
+    "keywords": "24h urine protein",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-24-hour-urinary-calcium",
+    "country": "INTL",
+    "name": "24-hour Urinary Calcium",
+    "keywords": "urine calcium",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-24-hour-urinary-creatinine",
+    "country": "INTL",
+    "name": "24-hour Urinary Creatinine",
+    "keywords": "urinary creatinine",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-urine-electrolytes",
+    "country": "INTL",
+    "name": "Urine Electrolytes",
+    "keywords": "urine sodium potassium chloride",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-urine-ketone",
+    "country": "INTL",
+    "name": "Urine Ketone",
+    "keywords": "ketones",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-urine-pregnancy-test-upt",
+    "country": "INTL",
+    "name": "Urine Pregnancy Test (UPT)",
+    "keywords": "urine hCG pregnancy",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-stool-r-m-e",
+    "country": "INTL",
+    "name": "Stool R/M/E",
+    "keywords": "stool routine microscopic examination stool RE RME feces মল",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-stool-occult-blood-fobt",
+    "country": "INTL",
+    "name": "Stool Occult Blood (FOBT)",
+    "keywords": "fecal occult blood FIT",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-fecal-immunochemical-test-fit",
+    "country": "INTL",
+    "name": "Fecal Immunochemical Test (FIT)",
+    "keywords": "stool occult blood immunochemical",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-stool-calprotectin",
+    "country": "INTL",
+    "name": "Stool Calprotectin",
+    "keywords": "fecal calprotectin",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-stool-reducing-substance",
+    "country": "INTL",
+    "name": "Stool Reducing Substance",
+    "keywords": "reducing sugar",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-stool-for-ova-and-parasites",
+    "country": "INTL",
+    "name": "Stool for Ova and Parasites",
+    "keywords": "O&P stool parasite",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-semen-analysis",
+    "country": "INTL",
+    "name": "Semen Analysis",
+    "keywords": "seminal fluid examination sperm count",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-csf-r-m-e",
+    "country": "INTL",
+    "name": "CSF R/M/E",
+    "keywords": "cerebrospinal fluid microscopy",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-csf-protein-and-glucose",
+    "country": "INTL",
+    "name": "CSF Protein and Glucose",
+    "keywords": "CSF chemistry",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-ascitic-fluid-analysis",
+    "country": "INTL",
+    "name": "Ascitic Fluid Analysis",
+    "keywords": "ascitic fluid cell count protein albumin",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-pleural-fluid-analysis",
+    "country": "INTL",
+    "name": "Pleural Fluid Analysis",
+    "keywords": "pleural fluid cell count glucose LDH protein",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-synovial-fluid-analysis",
+    "country": "INTL",
+    "name": "Synovial Fluid Analysis",
+    "keywords": "joint fluid crystals cell count",
+    "category": "Urinalysis and Stool"
+  },
+  {
+    "id": "investigation-intl-histopathology-biopsy",
+    "country": "INTL",
+    "name": "Histopathology (Biopsy)",
+    "keywords": "tissue biopsy histology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-intl-fnac",
+    "country": "INTL",
+    "name": "FNAC",
+    "keywords": "fine needle aspiration cytology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-intl-pap-smear",
+    "country": "INTL",
+    "name": "Pap Smear",
+    "keywords": "cervical cytology Papanicolaou",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-intl-liquid-based-cytology-lbc",
+    "country": "INTL",
+    "name": "Liquid Based Cytology (LBC)",
+    "keywords": "cervical cytology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-intl-hpv-dna-test",
+    "country": "INTL",
+    "name": "HPV DNA Test",
+    "keywords": "human papillomavirus cervical",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-intl-immunohistochemistry-ihc",
+    "country": "INTL",
+    "name": "Immunohistochemistry (IHC)",
+    "keywords": "immunostaining",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-intl-cytology-of-body-fluid",
+    "country": "INTL",
+    "name": "Cytology of Body Fluid",
+    "keywords": "malignant cells fluid cytology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-intl-skin-biopsy",
+    "country": "INTL",
+    "name": "Skin Biopsy",
+    "keywords": "dermatopathology",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-intl-renal-biopsy-histopathology",
+    "country": "INTL",
+    "name": "Renal Biopsy Histopathology",
+    "keywords": "kidney biopsy",
+    "category": "Histopathology and Cytology"
+  },
+  {
+    "id": "investigation-intl-s-psa-total",
+    "country": "INTL",
+    "name": "S. PSA (Total)",
+    "keywords": "prostate specific antigen",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-s-free-psa",
+    "country": "INTL",
+    "name": "S. Free PSA",
+    "keywords": "free prostate specific antigen",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-afp",
+    "country": "INTL",
+    "name": "AFP",
+    "keywords": "alpha fetoprotein",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-cea",
+    "country": "INTL",
+    "name": "CEA",
+    "keywords": "carcinoembryonic antigen",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-ca-125",
+    "country": "INTL",
+    "name": "CA-125",
+    "keywords": "cancer antigen 125",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-ca-19-9",
+    "country": "INTL",
+    "name": "CA 19-9",
+    "keywords": "carbohydrate antigen 19 9",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-ca-15-3",
+    "country": "INTL",
+    "name": "CA 15-3",
+    "keywords": "cancer antigen 15 3",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-beta-2-microglobulin",
+    "country": "INTL",
+    "name": "Beta-2 Microglobulin",
+    "keywords": "B2M",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-s-calcitonin",
+    "country": "INTL",
+    "name": "S. Calcitonin",
+    "keywords": "calcitonin",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-s-thyroglobulin",
+    "country": "INTL",
+    "name": "S. Thyroglobulin",
+    "keywords": "thyroglobulin",
+    "category": "Tumor Markers"
+  },
+  {
+    "id": "investigation-intl-x-ray-chest-pa-view",
+    "country": "INTL",
+    "name": "X-ray Chest PA View",
+    "keywords": "CXR chest radiograph",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-chest-lateral-view",
+    "country": "INTL",
+    "name": "X-ray Chest Lateral View",
+    "keywords": "chest lateral",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-chest-ap-view",
+    "country": "INTL",
+    "name": "X-ray Chest AP View",
+    "keywords": "chest AP",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-abdomen-erect",
+    "country": "INTL",
+    "name": "X-ray Abdomen (Erect)",
+    "keywords": "plain abdominal radiograph",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-kub",
+    "country": "INTL",
+    "name": "X-ray KUB",
+    "keywords": "kidney ureter bladder",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-pns-om-view",
+    "country": "INTL",
+    "name": "X-ray PNS (OM View)",
+    "keywords": "paranasal sinus",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-skull",
+    "country": "INTL",
+    "name": "X-ray Skull",
+    "keywords": "skull xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-cervical-spine-ap-lateral",
+    "country": "INTL",
+    "name": "X-ray Cervical Spine AP/Lateral",
+    "keywords": "C spine xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-thoracic-spine-ap-lateral",
+    "country": "INTL",
+    "name": "X-ray Thoracic Spine AP/Lateral",
+    "keywords": "D spine xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-lumbosacral-spine-ap-lateral",
+    "country": "INTL",
+    "name": "X-ray Lumbosacral Spine AP/Lateral",
+    "keywords": "LS spine xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-pelvis-ap-view",
+    "country": "INTL",
+    "name": "X-ray Pelvis AP View",
+    "keywords": "pelvic xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-shoulder-joint",
+    "country": "INTL",
+    "name": "X-ray Shoulder Joint",
+    "keywords": "shoulder xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-elbow-joint",
+    "country": "INTL",
+    "name": "X-ray Elbow Joint",
+    "keywords": "elbow xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-wrist-joint",
+    "country": "INTL",
+    "name": "X-ray Wrist Joint",
+    "keywords": "wrist xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-hand",
+    "country": "INTL",
+    "name": "X-ray Hand",
+    "keywords": "hand xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-hip-joint",
+    "country": "INTL",
+    "name": "X-ray Hip Joint",
+    "keywords": "hip xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-knee-joint-ap-lateral",
+    "country": "INTL",
+    "name": "X-ray Knee Joint AP/Lateral",
+    "keywords": "knee xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-ankle-joint",
+    "country": "INTL",
+    "name": "X-ray Ankle Joint",
+    "keywords": "ankle xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-foot",
+    "country": "INTL",
+    "name": "X-ray Foot",
+    "keywords": "foot xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-bone-age",
+    "country": "INTL",
+    "name": "X-ray Bone Age",
+    "keywords": "left hand wrist bone age",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-soft-tissue-neck",
+    "country": "INTL",
+    "name": "X-ray Soft Tissue Neck",
+    "keywords": "neck xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-x-ray-nasopharynx",
+    "country": "INTL",
+    "name": "X-ray Nasopharynx",
+    "keywords": "adenoids lateral nasopharynx",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-opg",
+    "country": "INTL",
+    "name": "OPG",
+    "keywords": "orthopantomogram panoramic dental xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-iopa",
+    "country": "INTL",
+    "name": "IOPA",
+    "keywords": "intraoral periapical dental xray",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-barium-swallow",
+    "country": "INTL",
+    "name": "Barium Swallow",
+    "keywords": "esophagogram",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-barium-meal",
+    "country": "INTL",
+    "name": "Barium Meal",
+    "keywords": "upper GI contrast study",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-ivu",
+    "country": "INTL",
+    "name": "IVU",
+    "keywords": "intravenous urography IVP",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-mcu",
+    "country": "INTL",
+    "name": "MCU",
+    "keywords": "micturating cystourethrogram VCUG",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-hsg",
+    "country": "INTL",
+    "name": "HSG",
+    "keywords": "hysterosalpingogram",
+    "category": "Radiology"
+  },
+  {
+    "id": "investigation-intl-usg-whole-abdomen",
+    "country": "INTL",
+    "name": "USG Whole Abdomen",
+    "keywords": "ultrasonography ultrasound abdomen",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-upper-abdomen",
+    "country": "INTL",
+    "name": "USG Upper Abdomen",
+    "keywords": "ultrasound upper abdomen",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-lower-abdomen",
+    "country": "INTL",
+    "name": "USG Lower Abdomen",
+    "keywords": "ultrasound lower abdomen",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-kub",
+    "country": "INTL",
+    "name": "USG KUB",
+    "keywords": "ultrasound kidney ureter bladder",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-kub-with-pvr",
+    "country": "INTL",
+    "name": "USG KUB with PVR",
+    "keywords": "post void residual urine",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-prostate-with-pvr",
+    "country": "INTL",
+    "name": "USG Prostate with PVR",
+    "keywords": "prostate post void residual",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-pelvis",
+    "country": "INTL",
+    "name": "USG Pelvis",
+    "keywords": "pelvic ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-tvs",
+    "country": "INTL",
+    "name": "USG TVS",
+    "keywords": "transvaginal sonography",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-pregnancy",
+    "country": "INTL",
+    "name": "USG Pregnancy",
+    "keywords": "obstetric ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-early-pregnancy",
+    "country": "INTL",
+    "name": "USG Early Pregnancy",
+    "keywords": "viability dating scan",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-anomaly-scan",
+    "country": "INTL",
+    "name": "USG Anomaly Scan",
+    "keywords": "fetal anomaly anatomy scan",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-fetal-growth",
+    "country": "INTL",
+    "name": "USG Fetal Growth",
+    "keywords": "growth scan",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-fetal-doppler",
+    "country": "INTL",
+    "name": "USG Fetal Doppler",
+    "keywords": "obstetric Doppler",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-bpp",
+    "country": "INTL",
+    "name": "USG BPP",
+    "keywords": "biophysical profile",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-thyroid",
+    "country": "INTL",
+    "name": "USG Thyroid",
+    "keywords": "thyroid ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-neck",
+    "country": "INTL",
+    "name": "USG Neck",
+    "keywords": "neck ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-breast",
+    "country": "INTL",
+    "name": "USG Breast",
+    "keywords": "breast sonography",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-scrotum",
+    "country": "INTL",
+    "name": "USG Scrotum",
+    "keywords": "testicular ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-hepatobiliary-system",
+    "country": "INTL",
+    "name": "USG Hepatobiliary System",
+    "keywords": "HBS ultrasound gallbladder liver",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-soft-tissue",
+    "country": "INTL",
+    "name": "USG Soft Tissue",
+    "keywords": "soft tissue sonography",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-usg-joint",
+    "country": "INTL",
+    "name": "USG Joint",
+    "keywords": "musculoskeletal ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-color-doppler-lower-limb-arterial",
+    "country": "INTL",
+    "name": "Color Doppler Lower Limb Arterial",
+    "keywords": "arterial duplex",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-color-doppler-lower-limb-venous",
+    "country": "INTL",
+    "name": "Color Doppler Lower Limb Venous",
+    "keywords": "venous duplex DVT",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-color-doppler-upper-limb",
+    "country": "INTL",
+    "name": "Color Doppler Upper Limb",
+    "keywords": "upper limb duplex",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-carotid-duplex-study",
+    "country": "INTL",
+    "name": "Carotid Duplex Study",
+    "keywords": "carotid Doppler",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-renal-artery-doppler",
+    "country": "INTL",
+    "name": "Renal Artery Doppler",
+    "keywords": "renal vascular ultrasound",
+    "category": "Ultrasonography"
+  },
+  {
+    "id": "investigation-intl-ct-scan-brain-plain",
+    "country": "INTL",
+    "name": "CT Scan Brain (Plain)",
+    "keywords": "CT head non contrast",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-scan-brain-with-contrast",
+    "country": "INTL",
+    "name": "CT Scan Brain with Contrast",
+    "keywords": "contrast CT head",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-scan-pns",
+    "country": "INTL",
+    "name": "CT Scan PNS",
+    "keywords": "CT paranasal sinuses",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-scan-chest",
+    "country": "INTL",
+    "name": "CT Scan Chest",
+    "keywords": "CT thorax",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-hrct-chest",
+    "country": "INTL",
+    "name": "HRCT Chest",
+    "keywords": "high resolution CT chest lung",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-scan-abdomen-and-pelvis",
+    "country": "INTL",
+    "name": "CT Scan Abdomen and Pelvis",
+    "keywords": "CT abdomen pelvis",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-kub",
+    "country": "INTL",
+    "name": "CT KUB",
+    "keywords": "CT stone protocol",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-urogram",
+    "country": "INTL",
+    "name": "CT Urogram",
+    "keywords": "CT urography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-pulmonary-angiogram-ctpa",
+    "country": "INTL",
+    "name": "CT Pulmonary Angiogram (CTPA)",
+    "keywords": "pulmonary CT angiography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-coronary-angiography",
+    "country": "INTL",
+    "name": "CT Coronary Angiography",
+    "keywords": "CCTA coronary CT",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-angiogram",
+    "country": "INTL",
+    "name": "CT Angiogram",
+    "keywords": "CTA",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-scan-cervical-spine",
+    "country": "INTL",
+    "name": "CT Scan Cervical Spine",
+    "keywords": "CT C spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-ct-scan-lumbosacral-spine",
+    "country": "INTL",
+    "name": "CT Scan Lumbosacral Spine",
+    "keywords": "CT LS spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-brain",
+    "country": "INTL",
+    "name": "MRI Brain",
+    "keywords": "magnetic resonance brain",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-brain-with-contrast",
+    "country": "INTL",
+    "name": "MRI Brain with Contrast",
+    "keywords": "contrast MRI brain",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-pituitary",
+    "country": "INTL",
+    "name": "MRI Pituitary",
+    "keywords": "pituitary MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-cervical-spine",
+    "country": "INTL",
+    "name": "MRI Cervical Spine",
+    "keywords": "MRI C spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-thoracic-spine",
+    "country": "INTL",
+    "name": "MRI Thoracic Spine",
+    "keywords": "MRI dorsal spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-lumbosacral-spine",
+    "country": "INTL",
+    "name": "MRI Lumbosacral Spine",
+    "keywords": "MRI LS spine",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-whole-spine",
+    "country": "INTL",
+    "name": "MRI Whole Spine",
+    "keywords": "spine MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-knee-joint",
+    "country": "INTL",
+    "name": "MRI Knee Joint",
+    "keywords": "knee MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-shoulder-joint",
+    "country": "INTL",
+    "name": "MRI Shoulder Joint",
+    "keywords": "shoulder MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-pelvis",
+    "country": "INTL",
+    "name": "MRI Pelvis",
+    "keywords": "pelvic MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mri-abdomen",
+    "country": "INTL",
+    "name": "MRI Abdomen",
+    "keywords": "abdominal MRI",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mrcp",
+    "country": "INTL",
+    "name": "MRCP",
+    "keywords": "magnetic resonance cholangiopancreatography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mra",
+    "country": "INTL",
+    "name": "MRA",
+    "keywords": "magnetic resonance angiography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mrv",
+    "country": "INTL",
+    "name": "MRV",
+    "keywords": "magnetic resonance venography",
+    "category": "CT and MRI"
+  },
+  {
+    "id": "investigation-intl-mammography-bilateral",
+    "country": "INTL",
+    "name": "Mammography (Bilateral)",
+    "keywords": "breast mammogram",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-intl-dexa-scan-bmd",
+    "country": "INTL",
+    "name": "DEXA Scan (BMD)",
+    "keywords": "bone mineral density densitometry",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-intl-bone-scan",
+    "country": "INTL",
+    "name": "Bone Scan",
+    "keywords": "bone scintigraphy",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-intl-thyroid-scan",
+    "country": "INTL",
+    "name": "Thyroid Scan",
+    "keywords": "thyroid scintigraphy",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-intl-renogram-dtpa",
+    "country": "INTL",
+    "name": "Renogram (DTPA)",
+    "keywords": "renal nuclear scan",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-intl-dmsa-renal-scan",
+    "country": "INTL",
+    "name": "DMSA Renal Scan",
+    "keywords": "renal cortical scan",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-intl-myocardial-perfusion-scan",
+    "country": "INTL",
+    "name": "Myocardial Perfusion Scan",
+    "keywords": "MPI cardiac perfusion",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-intl-pet-ct",
+    "country": "INTL",
+    "name": "PET-CT",
+    "keywords": "positron emission tomography CT",
+    "category": "Mammography and Nuclear Medicine"
+  },
+  {
+    "id": "investigation-intl-ecg-12-lead",
+    "country": "INTL",
+    "name": "ECG (12 Lead)",
+    "keywords": "electrocardiogram EKG",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-echocardiography-2d",
+    "country": "INTL",
+    "name": "Echocardiography (2D)",
+    "keywords": "echo heart ultrasound",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-color-doppler-echocardiography",
+    "country": "INTL",
+    "name": "Color Doppler Echocardiography",
+    "keywords": "echo Doppler",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-ett",
+    "country": "INTL",
+    "name": "ETT",
+    "keywords": "exercise tolerance test treadmill stress test",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-holter-monitoring-24-hour",
+    "country": "INTL",
+    "name": "Holter Monitoring (24-hour)",
+    "keywords": "ambulatory ECG",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-ambulatory-bp-monitoring-abpm",
+    "country": "INTL",
+    "name": "Ambulatory BP Monitoring (ABPM)",
+    "keywords": "24 hour blood pressure",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-stress-echocardiography",
+    "country": "INTL",
+    "name": "Stress Echocardiography",
+    "keywords": "stress echo",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-spirometry",
+    "country": "INTL",
+    "name": "Spirometry",
+    "keywords": "pulmonary function",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-pft",
+    "country": "INTL",
+    "name": "PFT",
+    "keywords": "pulmonary function test lung function",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-peak-expiratory-flow-rate",
+    "country": "INTL",
+    "name": "Peak Expiratory Flow Rate",
+    "keywords": "PEFR",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-dlco",
+    "country": "INTL",
+    "name": "DLCO",
+    "keywords": "diffusing capacity lung carbon monoxide",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-polysomnography",
+    "country": "INTL",
+    "name": "Polysomnography",
+    "keywords": "sleep study PSG",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-6-minute-walk-test",
+    "country": "INTL",
+    "name": "6-Minute Walk Test",
+    "keywords": "6MWT",
+    "category": "Cardiology and Respiratory"
+  },
+  {
+    "id": "investigation-intl-eeg",
+    "country": "INTL",
+    "name": "EEG",
+    "keywords": "electroencephalogram",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-intl-ncv",
+    "country": "INTL",
+    "name": "NCV",
+    "keywords": "nerve conduction velocity NCS",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-intl-emg",
+    "country": "INTL",
+    "name": "EMG",
+    "keywords": "electromyography",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-intl-vep",
+    "country": "INTL",
+    "name": "VEP",
+    "keywords": "visual evoked potential",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-intl-bera",
+    "country": "INTL",
+    "name": "BERA",
+    "keywords": "brainstem evoked response audiometry ABR",
+    "category": "Neurophysiology"
+  },
+  {
+    "id": "investigation-intl-pure-tone-audiometry-pta",
+    "country": "INTL",
+    "name": "Pure Tone Audiometry (PTA)",
+    "keywords": "hearing test audiogram",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-intl-tympanometry",
+    "country": "INTL",
+    "name": "Tympanometry",
+    "keywords": "impedance audiometry",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-intl-oae",
+    "country": "INTL",
+    "name": "OAE",
+    "keywords": "otoacoustic emissions",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-intl-visual-field-test",
+    "country": "INTL",
+    "name": "Visual Field Test",
+    "keywords": "perimetry",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-intl-oct",
+    "country": "INTL",
+    "name": "OCT",
+    "keywords": "optical coherence tomography",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-intl-fundus-photography",
+    "country": "INTL",
+    "name": "Fundus Photography",
+    "keywords": "retinal photography",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-intl-tonometry",
+    "country": "INTL",
+    "name": "Tonometry",
+    "keywords": "intraocular pressure IOP",
+    "category": "Auditory and Eye"
+  },
+  {
+    "id": "investigation-intl-upper-gi-endoscopy",
+    "country": "INTL",
+    "name": "Upper GI Endoscopy",
+    "keywords": "UGIE OGD gastroscopy",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-intl-colonoscopy",
+    "country": "INTL",
+    "name": "Colonoscopy",
+    "keywords": "lower GI endoscopy",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-intl-flexible-sigmoidoscopy",
+    "country": "INTL",
+    "name": "Flexible Sigmoidoscopy",
+    "keywords": "sigmoidoscopy",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-intl-ercp",
+    "country": "INTL",
+    "name": "ERCP",
+    "keywords": "endoscopic retrograde cholangiopancreatography",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-intl-fibroscan",
+    "country": "INTL",
+    "name": "FibroScan",
+    "keywords": "transient elastography liver stiffness CAP",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-intl-bronchoscopy",
+    "country": "INTL",
+    "name": "Bronchoscopy",
+    "keywords": "bronchial endoscopy",
+    "category": "Gastroenterology"
+  },
+  {
+    "id": "investigation-intl-uroflowmetry",
+    "country": "INTL",
+    "name": "Uroflowmetry",
+    "keywords": "urine flow rate",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-intl-urodynamic-study",
+    "country": "INTL",
+    "name": "Urodynamic Study",
+    "keywords": "urodynamics",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-intl-cystoscopy",
+    "country": "INTL",
+    "name": "Cystoscopy",
+    "keywords": "urinary bladder endoscopy",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-intl-ctg",
+    "country": "INTL",
+    "name": "CTG",
+    "keywords": "cardiotocography fetal monitoring",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-intl-nst",
+    "country": "INTL",
+    "name": "NST",
+    "keywords": "non stress test fetal",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-intl-colposcopy",
+    "country": "INTL",
+    "name": "Colposcopy",
+    "keywords": "cervical examination",
+    "category": "Urology and Obstetrics"
+  },
+  {
+    "id": "investigation-intl-karyotyping",
+    "country": "INTL",
+    "name": "Karyotyping",
+    "keywords": "chromosome analysis",
+    "category": "Genetics and Molecular"
+  },
+  {
+    "id": "investigation-intl-bcr-abl-pcr",
+    "country": "INTL",
+    "name": "BCR-ABL PCR",
+    "keywords": "BCR ABL molecular",
+    "category": "Genetics and Molecular"
+  },
+  {
+    "id": "investigation-intl-jak2-v617f-mutation",
+    "country": "INTL",
+    "name": "JAK2 V617F Mutation",
+    "keywords": "JAK2 mutation",
+    "category": "Genetics and Molecular"
+  },
+  {
+    "id": "investigation-intl-flow-cytometry",
+    "country": "INTL",
+    "name": "Flow Cytometry",
+    "keywords": "immunophenotyping",
+    "category": "Genetics and Molecular"
+  },
+  {
+    "id": "investigation-intl-thalassemia-mutation-analysis",
+    "country": "INTL",
+    "name": "Thalassemia Mutation Analysis",
+    "keywords": "globin gene analysis",
+    "category": "Genetics and Molecular"
+  }
+]
