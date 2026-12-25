@@ -5472,5 +5472,85 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-258f2078-d0c5-4a29-9073-606553ac4ed4",
+        "country": "INTL",
+        "name": "Hand eczema",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Levocetirizine",
+                "form": "Tab.",
+                "strength": "5 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "1",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "14",
+                "unit": "Days",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            },
+            {
+                "name": "Mometasone furoate 0.1%",
+                "form": "Ointment.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Apply a thin layer to the affected areas once daily at night for 14 days.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            },
+            {
+                "name": "White soft paraffin (Petrolatum)",
+                "form": "Ointment.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Apply generously to both hands 4–6 times daily, especially after handwashing. Continue long-term.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "Avoid direct contact with detergents, harsh soaps, bleach and irritating chemicals.",
+            "Wear protective waterproof gloves with cotton liners during household and occupational wet work.",
+            "Avoid wearing gloves for prolonged periods.",
+            "Wash hands with lukewarm water and gently pat dry.",
+            "Apply moisturizer immediately after every handwash.",
+            "Avoid scratching and excessive exposure to water.",
+            "Continue regular moisturizing even after symptoms resolve."
+        ]
     }
 ]
