@@ -5552,5 +5552,37 @@
             "Avoid scratching and excessive exposure to water.",
             "Continue regular moisturizing even after symptoms resolve."
         ]
+    },
+    {
+        "id": "bundled-bd-1d38e35c-444a-4bef-b10e-8ab869e0e687",
+        "country": "BD",
+        "name": "Vaginal laxity",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Femistin",
+                "form": "Cream.",
+                "strength": "0.1 %",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "ঘুমানোর আগে অ্যাপ্লিকেটর এর মাধ্যমে ০.৫ গ্রাম যোনি পথে লাগিয়ে ঘুমাবেন। ১ মাস।",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": [
+            "প্রথমে প্রস্রাব করে নিবেন। এরপর রিলাক্সে শুয়ে বা বসে প্রস্রাব ও বায়ু আটকে রাখার মতো করে মাংসপেশি সংকুচিত করবেন। ৫–১০ সেকেন্ড ধরে রাখবেন। ৫–১০ সেকেন্ড শিথিল করবেন। প্রতিবার ১০ বার করে দিনে ৩ বার করবেন।"
+        ]
     }
 ]
