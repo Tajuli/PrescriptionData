@@ -1525,10 +1525,52 @@
             {
                 "name": "Biotin",
                 "form": "Tab.",
-                "strength": "1000 mcg",
+                "strength": "5000 mcg",
                 "morning": "",
                 "afternoon": "1",
                 "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            },
+            {
+                "name": "Multivitamin + Multimineral (A–Z)",
+                "form": "Tab.",
+                "strength": "",
+                "morning": "",
+                "afternoon": "1",
+                "night": "",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            },
+            {
+                "name": "Elemental Zinc",
+                "form": "Tab.",
+                "strength": "20 mg",
+                "morning": "",
+                "afternoon": "",
+                "night": "1",
                 "customDose": "",
                 "meal": "After meal",
                 "duration": "3",
@@ -1565,7 +1607,11 @@
                 "bedtime": ""
             }
         ],
-        "advicePoints": []
+        "advicePoints": [
+            "Take a protein-rich diet (egg, fish, meat, milk, pulses).",
+            "Drink adequate water and maintain a healthy lifestyle.",
+            "Ensure 7–8 hours of quality sleep daily."
+        ]
     },
     {
         "id": "bundled-sa-cfd67b96-07ef-4f0c-9fb5-8ef07d00cf30",
