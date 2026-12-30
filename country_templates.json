@@ -5630,5 +5630,35 @@
         "advicePoints": [
             "প্রথমে প্রস্রাব করে নিবেন। এরপর রিলাক্সে শুয়ে বা বসে প্রস্রাব ও বায়ু আটকে রাখার মতো করে মাংসপেশি সংকুচিত করবেন। ৫–১০ সেকেন্ড ধরে রাখবেন। ৫–১০ সেকেন্ড শিথিল করবেন। প্রতিবার ১০ বার করে দিনে ৩ বার করবেন।"
         ]
+    },
+    {
+        "id": "bundled-intl-37d69544-3e6b-4f33-bd9d-e8371940cbff",
+        "country": "INTL",
+        "name": "Dandruff",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Ketoconazole",
+                "form": "Shampoo.",
+                "strength": "2 %",
+                "morning": "",
+                "afternoon": "",
+                "night": "",
+                "customDose": "Use shampoo every time you take a shower. First, apply a small amount of shampoo to remove excess oil from the scalp. Then apply a second, slightly larger amount of shampoo, massage it into the scalp, and leave it for 3–4 minutes. After that, gently rub and clean the scalp using the soft tips of your fingers, then rinse thoroughly with water.",
+                "meal": "",
+                "duration": "",
+                "unit": "",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "INTL",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
