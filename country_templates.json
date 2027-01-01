@@ -5660,5 +5660,35 @@
             }
         ],
         "advicePoints": []
+    },
+    {
+        "id": "bundled-bd-6cedfbc9-a5bc-453f-9f04-39f0f833c70a",
+        "country": "BD",
+        "name": "Abdominal Discomfort",
+        "keywords": "",
+        "medicines": [
+            {
+                "name": "Icturn",
+                "form": "Syp.",
+                "strength": "",
+                "morning": "3 spoon (5 mL)",
+                "afternoon": "3 spoon (5 mL)",
+                "night": "3 spoon (5 mL)",
+                "customDose": "",
+                "meal": "After meal",
+                "duration": "3",
+                "unit": "Months",
+                "frequency": "",
+                "route": "",
+                "instructions": "",
+                "eligibility": "",
+                "optionGroup": "",
+                "weightBased": false,
+                "ingredient": "",
+                "country": "BD",
+                "bedtime": ""
+            }
+        ],
+        "advicePoints": []
     }
 ]
